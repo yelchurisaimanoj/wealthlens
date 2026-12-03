@@ -12,7 +12,7 @@
 <div class="chips" id="presets"></div>
 <div class="chips" id="secfilter"></div>
 <div class="card" style="padding:6px 10px;overflow-x:auto"><table class="t" id="tbl"></table></div>
-<p class="note">Score = 40% momentum (12-1 month) · 30% quality (ROE, margins, low debt) · 15% value (PE, PB) · 15% trend & stability. Presets re-weight live. Universe: ~90 liquid NSE large caps. Prices EOD from Yahoo Finance. Not investment advice.</p>
+<p class="note">Score = 40% momentum (12-1 month) · 30% quality (ROE, margins, low debt) · 15% value (PE, PB) · 15% trend & stability. Presets re-weight live. Valuation verdict compares the stock's PE and PB with its own sector's median. Tap any stock for the "why". Universe: ~90 liquid NSE large caps. Prices EOD from Yahoo Finance. Not investment advice.</p>
 </div>
 <div class="scrim" id="scrim" onclick="closeD()"></div><div class="drawer" id="drawer"></div>
 <script>nav('stocks.html')</script>
@@ -31,12 +31,26 @@ function render(){
  $('#secfilter').innerHTML=secs.map(x=>`<div class="chip ${x===sec?'on':''}" onclick="sec='${x}';render()">${x}</div>`).join('');
  let rows=S.map(s=>({...s,sc:resc(s)})); if(sec!=='All')rows=rows.filter(s=>s.sector===sec);
  rows.sort((a,b)=>{const va=sortK==='score'?a.sc:a[sortK],vb=sortK==='score'?b.sc:b[sortK];return(va==null?1e9:va)-(vb==null?1e9:vb)?((va??-1e9)<(vb??-1e9)?-dir:dir):0;});
- const H=[['name','Stock'],['price','Price'],['r12m','1y'],['mom121','Mom'],['pe','PE'],['roe','ROE'],['score','Score']];
+ const H=[['name','Stock'],['price','Price'],['r12m','1y'],['mom121','Mom'],['val','Valuation'],['score','Score']];
  $('#tbl').innerHTML='<tr>'+H.map(([k,t])=>`<th onclick="dir=sortK==='${k}'?-dir:-1;sortK='${k}';render()">${t}${sortK===k?(dir<0?' ▾':' ▴'):''}</th>`).join('')+'</tr>'+
- rows.slice(0,60).map(s=>`<tr class="row" onclick="detail('${s.sym}')"><td><b>${s.name.replace(/ Limited| Ltd\.?/,'')}</b><br><span class="mut">${s.sector}</span></td>
+ rows.slice(0,60).map(s=>{const v=verdict(s);return `<tr class="row" onclick="detail('${s.sym}')"><td><b>${s.name.replace(/ Limited| Ltd\.?/,'')}</b><br><span class="mut">${s.sector}</span></td>
  <td>${fmtNum(s.price)}</td><td class="${cls(s.r12m)}">${fmtPctS(s.r12m)}</td><td class="${cls(s.mom121)}">${fmtPctS(s.mom121)}</td>
- <td>${s.pe??'—'}</td><td>${s.roe!=null?fmtPct(s.roe):'—'}</td><td><span class="score ${scoreCls(s.sc)}">${s.sc}</span></td></tr>`).join('');
+ <td><span class="pill ${v.cls}">${v.label}</span></td><td><span class="score ${scoreCls(s.sc)}">${s.sc}</span></td></tr>`;}).join('');
 }
+let SECMED={};
+function med(arr){arr=arr.filter(x=>x!=null&&x>0).sort((a,b)=>a-b);return arr.length?arr[Math.floor(arr.length/2)]:null;}
+window.verdict=s=>{const mp=SECMED[s.sector]||{};const rel=[];
+ if(s.pe!=null&&s.pe>0&&mp.pe)rel.push(mp.pe/s.pe); if(s.pb!=null&&s.pb>0&&mp.pb)rel.push(mp.pb/s.pb);
+ if(!rel.length)return{label:'NM',cls:'neu',txt:'no positive earnings to value'};
+ const r=rel.reduce((a,b)=>a+b)/rel.length;
+ const txt=[s.pe!=null&&mp.pe?`PE ${s.pe} vs sector ~${Math.round(mp.pe)}`:null,s.pb!=null&&mp.pb?`PB ${s.pb} vs sector ~${mp.pb.toFixed(1)}`:null].filter(Boolean).join(' · ');
+ return r>=1.25?{label:'Cheap',cls:'pos',txt}:r>=0.85?{label:'Fair',cls:'neu',txt}:{label:'Expensive',cls:'neg',txt};};
+window.whyStock=s=>{const v=verdict(s);const out=[];
+ if(s.mom121!=null)out.push(`${s.mom121>0?'Momentum strong':'Momentum weak'}: ${fmtPctS(s.mom121)} over the last 12 months (excl. latest month)${s.aboveMA200?', trading above its 200-day average':', below its 200-day average'}.`);
+ if(s.roe!=null){const mr=med(S.filter(x=>x.sector===s.sector).map(x=>x.roe));out.push(`Quality: ROE ${fmtPct(s.roe)}${mr!=null?` vs sector median ${fmtPct(mr)}`:''}${s.de!=null?`, debt/equity ${(s.de/100).toFixed(2)}`:''}.`);}
+ out.push(`Valuation: ${v.label.toLowerCase()} — ${v.txt}.`);
+ out.push(`Overall score ${resc(s)}/100 (${Object.keys(PRESETS).find(k=>JSON.stringify(PRESETS[k])===JSON.stringify(cur))||'Balanced'} preset). Not advice — check the full metrics below.`);
+ return out;};
 window.detail=sym=>{const s=S.find(x=>x.sym===sym);const sc=resc(s);
  $('#drawer').innerHTML=`<div style="display:flex;justify-content:space-between;align-items:start"><div>
  <h1 style="margin:0">${s.name.replace(/ Limited| Ltd\.?/,'')}</h1><div class="mut">${s.sector} · ${s.sym} · ${fmtCr(s.mcap)}</div></div>
@@ -52,7 +66,9 @@ window.detail=sym=>{const s=S.find(x=>x.sym===sym);const sc=resc(s);
  <div class="card"><div class="mut">Margin</div><b>${s.margin!=null?fmtPct(s.margin):'—'}</b></div>
  <div class="card"><div class="mut">Beta</div><b>${s.beta??'—'}</b></div>
  <div class="card"><div class="mut">Above 200-DMA</div><b class="${s.aboveMA200?'up':'dn'}">${s.aboveMA200?'Yes':'No'}</b></div>
- </div><p class="note">EOD data · Yahoo Finance · ${s.asof}. Fundamentals: trailing. <a href="news.html">Related news →</a></p>
+ </div>
+ <div class="card insight" style="margin-top:10px"><b style="color:var(--acc2)">Why this score</b><ul style="margin:6px 0 0 16px;font-size:13px;line-height:1.55">${whyStock(s).map(w=>`<li>${w}</li>`).join('')}</ul></div>
+ <p class="note">EOD data · Yahoo Finance · ${s.asof}. Fundamentals: trailing. Valuation verdict = PE/PB vs sector median. <a href="news.html">Related news →</a> · <a href="methodology.html">Methodology →</a></p>
  <button class="btn ghost" onclick="closeD()">Close</button>`;
  $('#scrim').classList.add('open');$('#drawer').classList.add('open');};
 window.closeD=()=>{$('#scrim').classList.remove('open');$('#drawer').classList.remove('open')};
@@ -66,6 +82,7 @@ window.closeD=()=>{$('#scrim').classList.remove('open');$('#drawer').classList.r
  S.forEach(s=>{s.p_mom=pct(S.map(x=>x.mom121),s.mom121);s.p_r3=pct(S.map(x=>x.r3m),s.r3m);
   s.p_roe=pct(S.map(x=>x.roe),s.roe);s.p_mg=pct(S.map(x=>x.margin),s.margin);
   s.p_de=pct(S.map(x=>x.de),s.de);s.p_pe=pct(S.map(x=>x.pe),s.pe);s.p_pb=pct(S.map(x=>x.pb),s.pb);s.p_vol=pct(S.map(x=>x.vol),s.vol);});
+ for(const sec of new Set(S.map(s=>s.sector))){const g=S.filter(x=>x.sector===sec);SECMED[sec]={pe:med(g.map(x=>x.pe)),pb:med(g.map(x=>x.pb))};}
  render();
  if(location.hash)detail(location.hash.slice(1));
 })();

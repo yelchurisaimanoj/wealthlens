@@ -26,6 +26,14 @@ function render(){
  <td class="${cls(f.cagr3)}">${fmtPctS(f.cagr3)}</td><td>${f.sharpe3??'—'}</td><td class="dn">${fmtPct(f.maxdd3)}</td>
  <td>${f.consist!=null?fmtPct(f.consist,0):'—'}</td><td><span class="score ${scoreCls(f.score)}">${f.score}</span></td></tr>`).join('');
 }
+function med(arr){arr=arr.filter(x=>x!=null).sort((a,b)=>a-b);return arr.length?arr[Math.floor(arr.length/2)]:null;}
+window.whyFund=f=>{const g=D.categories[f.category]||[];const out=[];
+ if(f.consist!=null)out.push(`${f.consist>=0.6?'Consistent performer':'Inconsistent'}: beat its category median in ${fmtPct(f.consist,0)} of rolling 1-year windows${f.roll1yMed!=null?` (median 1y return ${fmtPctS(f.roll1yMed)})`:''}.`);
+ const ms=med(g.map(x=>x.sharpe3));if(f.sharpe3!=null)out.push(`Risk-adjusted: Sharpe ${f.sharpe3}${ms!=null?` vs category median ${ms}`:''}${f.sortino3!=null?`, Sortino ${f.sortino3}`:''}.`);
+ const md=med(g.map(x=>x.maxdd3));if(f.maxdd3!=null)out.push(`Falls ${md!=null&&f.maxdd3>md?'less':'more'} than peers in bad markets: worst 3y drawdown ${fmtPct(f.maxdd3)}${md!=null?` vs category ${fmtPct(md)}`:''}${f.downCap!=null?`, down capture ${f.downCap} (index=100)`:''}.`);
+ const mv=med(g.map(x=>x.vol3));if(f.vol3!=null&&mv!=null)out.push(`Risk level: ${f.vol3<=mv*0.9?'lower than':f.vol3>=mv*1.1?'higher than':'typical for'} its category (volatility ${fmtPct(f.vol3)} vs ${fmtPct(mv)}).`);
+ out.push(`WealthLens score ${f.score}/100 within ${f.category.replace('_',' ')}. Not advice — past consistency does not guarantee future returns.`);
+ return out;};
 window.detail=async code=>{const f=(D.categories[cat]||[]).find(x=>x.code===code);
  $('#drawer').innerHTML=`<div style="display:flex;justify-content:space-between;align-items:start"><div>
  <h1 style="margin:0;font-size:19px">${f.name}</h1><div class="mut">${f.amc} · ${CATS[f.category]}</div></div>
@@ -47,6 +55,7 @@ window.detail=async code=>{const f=(D.categories[cat]||[]).find(x=>x.code===code
  <div class="card"><div class="mut">Volatility (3y)</div><b>${fmtPct(f.vol3)}</b></div>
  </div>
  <div class="legend"><span><i style="background:var(--acc2)"></i>12m NAV path (rebased to 100)</span></div>
+ <div class="card insight" style="margin-top:10px"><b style="color:var(--acc2)">Why this score</b><ul style="margin:6px 0 0 16px;font-size:13px;line-height:1.55">${whyFund(f).map(w=>`<li>${w}</li>`).join('')}</ul></div>
  <p class="note">Consistency = % of rolling 1-year windows beating category median. Capture ratios vs Nifty 50 (price index) over 3y. Down capture under 100 = falls less than index. <a href="methodology.html">Methodology →</a></p>
  <button class="btn ghost" onclick="closeD()">Close</button>`;
  $('#scrim').classList.add('open');$('#drawer').classList.add('open');
