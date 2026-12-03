@@ -2,7 +2,7 @@
 """Shape fetched news into news.json: market feed, per-sector, per-stock, sentiment."""
 import json, datetime
 from collections import defaultdict
-P='/home/sandbox/wealthlens/pipeline'; SITE=P+'/../data'
+SITE=P+'/../data'
 raw=json.load(open(f'{P}/news_raw.json'))['items']
 mk=[{'src':i['src'],'title':i['title'],'url':i['url'],'ts':i['ts'],'sent':i['sent']} for i in raw[:30]]
 sec=defaultdict(list); stk=defaultdict(list)

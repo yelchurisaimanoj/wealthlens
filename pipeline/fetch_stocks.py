@@ -32,7 +32,7 @@ def curl(url, cookie=None, timeout=25):
     return r.stdout
 
 def main():
-    jar = '/tmp/inv/yck.txt'
+    jar = os.path.join(OUT,'yck.txt')
     if not os.path.exists(jar):
         subprocess.run(['curl', '-sS', '--max-time', '15', '-c', jar, '-A', UA,
                         'https://fc.yahoo.com', '-o', '/dev/null'])

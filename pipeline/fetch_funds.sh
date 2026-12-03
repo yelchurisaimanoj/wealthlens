@@ -2,7 +2,7 @@
 # Fetch full NAV histories for fund codes listed in a file (one code per line).
 # Usage: fetch_funds.sh <code-file> <out-dir>
 set -u
-OUT="${2:-/home/sandbox/wealthlens/pipeline/funds_raw}"
+OUT="${2:-$(dirname $(readlink -f $0))/funds_raw}"
 mkdir -p "$OUT"
 fetch_one() {
   code="$1"; out="$2"

@@ -5,7 +5,7 @@ import json, re, sys
 
 import os
 RAW = os.path.join(os.path.dirname(os.path.abspath(__file__)),'mf-all.json')
-OUT = '/home/sandbox/wealthlens/pipeline/funds_plan.json'
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)),'funds_plan.json')
 
 CATS = {
   'large_cap': {
