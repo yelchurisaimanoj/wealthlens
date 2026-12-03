@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Market News — WealthLens</title>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b1220">
+<link rel="icon" href="assets/icon-192.png"><link rel="stylesheet" href="css/app.css">
+</head><body>
+<script src="js/app.js"></script>
+<script>header('News that feeds the analysis')</script>
+<div class="wrap">
+<h1>Market news</h1>
+<div class="sub" id="sub"></div>
+<div class="chips" id="fl"></div>
+<div class="card" id="news"></div>
+<p class="note">Headlines from public RSS feeds (Economic Times, Moneycontrol, Mint), refreshed by the daily job. Tone is a simple keyword count — direction only. Items link to the publisher.</p>
+</div>
+<script>nav('news.html')</script>
+<script>
+let N,cur='All';
+function render(){
+ const secs=['All',...Object.keys(N.sectors)];
+ $('#fl').innerHTML=secs.map(k=>`<div class="chip ${k===cur?'on':''}" onclick="cur='${k}';render()">${k}</div>`).join('');
+ const items=cur==='All'?N.market:N.sectors[cur]||[];
+ $('#news').innerHTML=items.map(n=>`<div style="padding:10px 2px;border-bottom:1px solid #1a2338">
+ <a class="newstit" href="${n.url}" target="_blank" rel="noopener">${n.title}</a>
+ <div class="mut" style="margin-top:3px">${n.src} · ${ago(n.ts)} <span class="pill ${n.sent>0?'pos':n.sent<0?'neg':'neu'}" style="margin-left:6px">${n.sent>0?'positive':n.sent<0?'negative':'neutral'}</span></div></div>`).join('')||'<div class="mut" style="padding:8px">Nothing tagged here today.</div>';
+}
+(async()=>{N=await loadJSON('data/news.json');
+ $('#sub').textContent='As of '+N.asof+' · overall tone '+(N.marketSent>0?'positive':N.marketSent<0?'negative':'mixed')+' ('+N.marketSent+')';
+ render();})();
+</script>
+</body></html>

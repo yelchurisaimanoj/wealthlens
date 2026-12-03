@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Portfolio Review — WealthLens</title>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b1220">
+<link rel="icon" href="assets/icon-192.png"><link rel="stylesheet" href="css/app.css">
+</head><body>
+<script src="js/app.js"></script>
+<script>header('Portfolio review')</script>
+<div class="wrap">
+<h1>Portfolio review</h1>
+<div class="sub">True XIRR from cash flows, plus an allocation check. Saved only on this device.</div>
+
+<h2>1 · Your cash flows</h2>
+<div class="card">
+<div id="flows"></div>
+<button class="btn ghost" style="margin-top:10px" onclick="addRow()">+ Add investment / redemption</button>
+<label>Current total value (₹)</label><input id="curval" type="number" inputmode="numeric" placeholder="e.g. 850000">
+<label>As of date</label><input id="curdate" type="date">
+<button class="btn" style="margin-top:14px" onclick="calc()">Compute my returns</button>
+</div>
+<div class="grid g3" style="margin-top:12px" id="result"></div>
+
+<h2>2 · Allocation check</h2>
+<div class="card">
+<label>Equity % </label><input id="aeq" type="number" value="70">
+<label>Debt / FD %</label><input id="adebt" type="number" value="20">
+<label>Gold / other %</label><input id="agold" type="number" value="10">
+<label>Money needed in</label>
+<select id="hor"><option value="1">Under 3 years</option><option value="2" selected>3–7 years</option><option value="3">7+ years</option></select>
+<div id="alloc" style="margin-top:12px"></div>
+</div>
+<p class="note">XIRR is the annualized return that makes your cash flows worth today's value — the honest measure for SIPs and staggered investing. Allocation bands are rules of thumb used by planners, not advice. Formula details in Methodology.</p>
+</div>
+<script>nav('portfolio.html')</script>
+<script>
+let rows=JSON.parse(localStorage.getItem('wl_flows')||'null')||[{d:'',a:''},{d:'',a:''}];
+function save(){localStorage.setItem('wl_flows',JSON.stringify(rows));}
+function renderRows(){$('#flows').innerHTML=rows.map((r,i)=>`<div style="display:flex;gap:8px;margin-top:8px">
+<input type="date" value="${r.d}" onchange="rows[${i}].d=this.value;save()">
+<input type="number" inputmode="numeric" placeholder="₹ amount" value="${r.a}" onchange="rows[${i}].a=this.value;save()">
+<select style="width:110px" onchange="rows[${i}].t=this.value;save()"><option value="-" ${r.t!=='+'?'selected':''}>Invested</option><option value="+" ${r.t==='+'?'selected':''}>Redeemed</option></select>
+</div>`).join('');}
+window.addRow=()=>{rows.push({d:'',a:'',t:'-'});save();renderRows();};
+window.calc=()=>{const flows=rows.filter(r=>r.d&&r.a).map(r=>({d:new Date(r.d),a:(r.t==='+'?1:-1)*Math.abs(+r.a)}));
+ const cv=+$('#curval').value,cd=$('#curdate').value?new Date($('#curdate').value):new Date();
+ if(flows.length<1||!cv){$('#result').innerHTML='<div class="card mut">Add at least one cash flow and the current value.</div>';return;}
+ flows.push({d:cd,a:cv});flows.sort((a,b)=>a.d-b.d);
+ const x=xirr(flows);
+ const inv=flows.filter(f=>f.a<0).reduce((s,f)=>s-f.a,0),red=flows.filter(f=>f.a>0&&f.d<cd).reduce((s,f)=>s+f.a,0);
+ const abs=(cv+red-inv)/inv;
+ $('#result').innerHTML=`<div class="card"><div class="mut">Invested</div><div class="kpi">₹${fmtNum(inv,0)}</div></div>
+ <div class="card"><div class="mut">Gain</div><div class="kpi ${cv+red-inv>=0?'up':'dn'}">${fmtPctS(abs)}</div></div>
+ <div class="card"><div class="mut">XIRR</div><div class="kpi ${x>=0?'up':'dn'}">${x==null?'—':fmtPctS(x)}</div></div>`;};
+function alloc() {const eq=+$('#aeq').value||0,hor=+$('#hor').value;
+ const band=hor===1?[0,30]:hor===2?[40,70]:[60,85];
+ const ok=eq>=band[0]&&eq<=band[1];
+ $('#alloc').innerHTML=`<div class="mut">Suggested equity band for this horizon: <b style="color:var(--txt)">${band[0]}–${band[1]}%</b></div>
+ <div class="bar" style="margin:8px 0"><i class="${ok?'':'warn'}" style="width:${Math.min(100,eq)}%"></i></div>
+ <div style="font-size:13.5px">${ok?`Your ${eq}% equity sits inside the band.`:eq<band[0]?`Your ${eq}% equity is below the band — growth may fall short for this horizon.`:`Your ${eq}% equity is above the band — expect deep drawdowns if markets fall.`}</div>`;}
+['aeq','adebt','agold','hor'].forEach(id=>document.addEventListener('input',e=>{if(e.target.id===id)alloc();}));
+renderRows();alloc();
+</script>
+</body></html>

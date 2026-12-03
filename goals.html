@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Goal Planner — WealthLens</title>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b1220">
+<link rel="icon" href="assets/icon-192.png"><link rel="stylesheet" href="css/app.css">
+</head><body>
+<script src="js/app.js"></script>
+<script>header('Goal-based SIP planner')</script>
+<div class="wrap">
+<h1>Goal planner</h1>
+<div class="sub">What a goal costs in the future, and the monthly SIP that gets there.</div>
+<div class="card">
+<label>Goal cost in today's money (₹)</label><input id="cost" type="number" inputmode="numeric" value="2500000">
+<label>Years to the goal</label><input id="yrs" type="number" inputmode="numeric" value="10">
+<label>Expected inflation (%/yr)</label><input id="inf" type="number" inputmode="decimal" value="6">
+<label>Expected return (%/yr)</label><input id="ret" type="number" inputmode="decimal" value="12">
+<label>Yearly SIP step-up (%)</label><input id="step" type="number" inputmode="decimal" value="10">
+<button class="btn" style="margin-top:14px" onclick="calc()">Plan it</button>
+</div>
+<div class="grid g2" style="margin-top:12px" id="result"></div>
+<div class="card" style="margin-top:12px" id="chart"></div>
+<div class="card" id="mix" style="margin-top:12px"></div>
+<p class="note">SIP compounds monthly; step-up raises the SIP once a year. Returns are assumptions you set, never promises. See Methodology.</p>
+</div>
+<script>nav('goals.html')</script>
+<script>
+function calc(){
+ const cost=+$('#cost').value,yrs=+$('#yrs').value,inf=+$('#inf').value/100,ret=+$('#ret').value/100,step=+$('#step').value/100;
+ if(!cost||!yrs)return;
+ const goal=cost*Math.pow(1+inf,yrs);
+ const need=sipNeeded(goal,yrs,ret,step);
+ const invested=Array.from({length:yrs},(_,y)=>need*12*Math.pow(1+step,y)).reduce((a,b)=>a+b,0);
+ $('#result').innerHTML=`<div class="card"><div class="mut">Future cost of goal</div><div class="kpi">₹${fmtNum(goal,0)}</div><div class="mut">today's ₹${fmtNum(cost,0)} at ${fmtPct(inf,0)} inflation</div></div>
+ <div class="card"><div class="mut">Monthly SIP needed</div><div class="kpi" style="color:var(--acc2)">₹${fmtNum(need,0)}</div><div class="mut">${step>0?'+ '+fmtPct(step,0)+' step-up yearly':'flat'}</div></div>`;
+ // growth chart
+ const mr=Math.pow(1+ret,1/12)-1;let fv=0;const pts=[0];
+ for(let m=1;m<=yrs*12;m++){const p=need*Math.pow(1+step,Math.floor((m-1)/12));fv=(fv+p)*(1+mr);if(m%12===0)pts.push(fv);}
+ $('#chart').innerHTML=`<b>Corpus build-up</b>${spark(pts,{h:70})}
+ <div class="legend"><span><i style="background:var(--acc2)"></i>Corpus ₹${fmtNum(fv,0)}</span><span><i style="background:var(--mut)"></i>Invested ₹${fmtNum(invested,0)}</span></div>`;
+ const band=yrs<3?'Mostly debt / liquid funds. Equity is a bet under 3 years.':yrs<7?'Hybrid tilt: ~50–70% equity, rest debt.':'Equity-led: ~70–85% equity (flexi/large+mid), rest debt.';
+ $('#mix').innerHTML=`<b>Suggested posture (${yrs}y horizon)</b><p style="margin-top:6px;font-size:13.5px" class="mut">${band}</p>`;
+}
+calc();
+</script>
+</body></html>

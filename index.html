@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>WealthLens — Advisor-grade investment research</title>
+<meta name="description" content="Multi-factor stock screening, mutual fund rankings beyond past returns, sector outlook and goal planning for Indian investors and advisors.">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b1220">
+<link rel="icon" href="assets/icon-192.png"><link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head><body>
+<script src="js/app.js"></script>
+<script>header('Research portal for MF distributors & advisors')</script>
+<div class="wrap">
+<h1>Market pulse</h1>
+<div class="sub" id="mktsub">Loading…</div>
+<div class="grid g3" id="mkt"></div>
+
+<h2>Sector outlook <a class="more" href="sectors.html">All sectors ›</a></h2>
+<div class="sub">Evidence-based: momentum, relative strength, trend, news tone</div>
+<div class="grid g2" id="sec"></div>
+
+<h2>Top stocks <a class="more" href="stocks.html">Screener ›</a></h2>
+<div class="sub">Multi-factor score: momentum · quality · value · trend</div>
+<div class="card" style="padding:6px 10px"><table class="t" id="topstocks"></table></div>
+
+<h2>Top funds <a class="more" href="funds.html">All rankings ›</a></h2>
+<div class="sub">Risk-adjusted returns, consistency, drawdown control</div>
+<div class="card" style="padding:6px 10px"><table class="t" id="topfunds"></table></div>
+
+<h2>Today's insight</h2>
+<div class="card insight" id="insight"></div>
+
+<h2>Latest market news <a class="more" href="news.html">All news ›</a></h2>
+<div class="card" id="news"></div>
+<p class="note">Research tool, not investment advice. Every figure shows its source and date — see Methodology.</p>
+</div>
+<script>nav('index.html')</script>
+<script>
+(async()=>{
+const [mkt,sec,stk,fnd,nws]=await Promise.all(['data/market.json','data/sectors.json','data/stocks.json','data/funds.json','data/news.json'].map(loadJSON));
+$('#mktsub').textContent='As of '+mkt.asof+' · Source: Yahoo Finance (EOD)';
+const tiles=[['Nifty 50',mkt.nifty],['Sensex',mkt.sensex],['Midcap 50',mkt.midcap]].filter(t=>t[1]);
+$('#mkt').innerHTML=tiles.map(([n,i])=>`<div class="card"><div class="mut">${n}</div>
+<div class="kpi ${cls(i.r1d)}">${fmtNum(i.price)}</div>
+<div class="${cls(i.r1d)}" style="font-size:13px;font-weight:700">${fmtPctS(i.r1d)} <span class="mut" style="font-weight:400">1d</span> · ${fmtPctS(i.r1y)} <span class="mut" style="font-weight:400">1y</span></div>
+${spark(i.spark)}</div>`).join('');
+$('#sec').innerHTML=sec.sectors.slice(0,4).map(s=>`<div class="card">
+<div style="display:flex;justify-content:space-between;align-items:center"><b>${s.sector}</b><span class="score ${scoreCls(s.score)}">${s.score}</span></div>
+<div class="mut" style="margin:4px 0">${s.outlook} · 3m ${fmtPctS(s.r3m)} vs Nifty ${fmtPctS(sec.nifty3m)}</div>
+<div class="bar"><i class="${s.score>=52?'':s.score>=40?'warn':'bad'}" style="width:${s.score}%"></i></div>
+${spark(s.spark)}</div>`).join('');
+$('#topstocks').innerHTML='<tr><th>Stock</th><th>Price</th><th>Score</th></tr>'+stk.stocks.slice(0,5).map(s=>
+`<tr class="row" onclick="location='stocks.html#${s.sym}'"><td><b>${s.name.replace(/ Limited| Ltd\.?/,'')}</b><br><span class="mut">${s.sector}</span></td>
+<td>${fmtNum(s.price)}<br><span class="${cls(s.r12m)}" style="font-size:11px">${fmtPctS(s.r12m)} 1y</span></td>
+<td><span class="score ${scoreCls(s.score)}">${s.score}</span></td></tr>`).join('');
+const cats=Object.values(fnd.categories).flat().sort((a,b)=>b.score-a.score).slice(0,5);
+$('#topfunds').innerHTML='<tr><th>Fund</th><th>3y CAGR</th><th>Score</th></tr>'+cats.map(f=>
+`<tr class="row" onclick="location='funds.html#${f.code}'"><td><b>${f.name}</b><br><span class="mut">${fnd.categories&&f.category}</span></td>
+<td class="${cls(f.cagr3)}">${fmtPctS(f.cagr3)}</td><td><span class="score ${scoreCls(f.score)}">${f.score}</span></td></tr>`).join('');
+const tips=[
+'Rank funds on risk-adjusted return and consistency, not last year’s return. A fund that wins with half the drawdown usually keeps more clients invested.',
+'Check rolling returns, not point-to-point. A fund that beat its category median in most rolling 1-year windows is consistent, not lucky.',
+'Downside capture below 100 means the fund falls less than the index in bad months. That matters more to clients than upside capture.',
+'For goals under 3 years, equity is a bet, not a plan. Match the product to the horizon first.',
+'News sentiment is a temperature check, not a signal. Confirm with price trend before acting on headlines.',
+'Expense ratio compounds too. On a 15-year SIP, a 0.5% lower expense can add several lakhs to the corpus.',
+'When a sector leads on both 3-month momentum and relative strength vs Nifty, the trend usually has institutional support.',
+'Direct plans and regular plans hold the same stocks. The difference is cost — and cost is the one return driver you control upfront.'];
+$('#insight').innerHTML=`<b style="color:var(--acc2)">Advisor note ${new Date().getDate()%tips.length+1}/${tips.length}</b><p style="margin-top:6px;font-size:14.5px">${tips[new Date().getDate()%tips.length]}</p>`;
+$('#news').innerHTML=nws.market.slice(0,6).map(n=>`<div style="padding:9px 2px;border-bottom:1px solid #1a2338">
+<a class="newstit" href="${n.url}" target="_blank" rel="noopener">${n.title}</a>
+<div class="mut" style="margin-top:3px">${n.src} · ${ago(n.ts)} <span class="pill ${n.sent>0?'pos':n.sent<0?'neg':'neu'}" style="margin-left:6px">${n.sent>0?'positive':n.sent<0?'negative':'neutral'}</span></div></div>`).join('')||'<div class="mut">No news fetched.</div>';
+})().catch(e=>{$('#mktsub').textContent='Could not load data: '+e.message});
+</script>
+</body></html>

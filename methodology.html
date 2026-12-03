@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Methodology — WealthLens</title>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b1220">
+<link rel="icon" href="assets/icon-192.png"><link rel="stylesheet" href="css/app.css">
+</head><body>
+<script src="js/app.js"></script>
+<script>header('Methodology & data sources')</script>
+<div class="wrap">
+<h1>Methodology</h1>
+<div class="sub">Everything on this portal is mechanical and checkable. This page is the rulebook.</div>
+
+<h2>Data sources</h2>
+<div class="card">
+<p style="font-size:13.5px"><b>Mutual funds</b> — NAV history from AMFI (the official industry association) via the free MFAPI.in mirror, updated 6x daily. Universe: Direct Plan, Growth option schemes across 7 categories (Large, Flexi/Multi, Mid, Small, ELSS, Hybrid/BAF, Nifty 50 index). Funds with NAVs older than 10 days or under ~1 year of history are dropped from rankings.<br><br>
+<b>Stocks & indices</b> — NSE end-of-day prices (3y daily) and trailing fundamentals (PE, PB, ROE, debt/equity, margins) from Yahoo Finance. Universe: ~90 liquid large caps.<br><br>
+<b>News</b> — public RSS feeds (Economic Times, Moneycontrol, Mint), refreshed by the daily job, linked to the publisher.<br><br>
+<b>Updates</b> — a free scheduled job rebuilds all data daily and publishes it; fund detail pages also check the latest NAV live from MFAPI.</p></div>
+
+<h2>Fund score (0–100, within category)</h2>
+<div class="card"><p style="font-size:13.5px">
+30% risk-adjusted return — average percentile of Sharpe and Sortino (3y daily NAV returns, risk-free 6.5%).<br>
+25% consistency — % of rolling 1-year windows (monthly steps, up to 5y) beating the category median for the same window.<br>
+25% returns — average percentile of 1/3/5y CAGR (available years only).<br>
+20% drawdown control — inverse percentile of max drawdown over 3y.<br><br>
+Capture ratios: average monthly return in months the Nifty rose (up) or fell (down), divided by the Nifty's, x100. Nifty 50 is the price index (no dividends) — it slightly understates the true benchmark.<br>
+Missing metrics re-normalize the weights over what exists; the fund shows "—" where data is insufficient.</p></div>
+
+<h2>Stock score (0–100, across universe)</h2>
+<div class="card"><p style="font-size:13.5px">
+40% momentum — 12-1 month momentum (60%) + 3-month return (40%).<br>
+30% quality — ROE (50%), profit margin (25%), low debt/equity (25%).<br>
+15% value — inverse PE (60%) and PB (40%) percentiles.<br>
+15% trend & stability — above 200-DMA (50%), low 1y volatility (50%).<br>
+Presets re-weight these live; underlying factor percentiles don't change.</p></div>
+
+<h2>Sector outlook (0–100)</h2>
+<div class="card"><p style="font-size:13.5px">45% momentum (3m + 6m sector index returns) · 25% relative strength vs Nifty (3m) · 15% trend (above/below 200-DMA) · 5% low volatility · 10% news tone (keyword count on headlines: direction only). Bands: 65+ Strong, 52+ Positive, 40+ Neutral, below 40 Cautious. Evidence about the present, not a guarantee of the future.</p></div>
+
+<h2>Calculators</h2>
+<div class="card"><p style="font-size:13.5px">
+XIRR — annualized rate solving Σ cashflow / (1+r)^years = 0 by bisection. Investments negative, redemptions and current value positive.<br>
+Goal planner — future cost = today's cost x (1+inflation)^years; SIP solves future value of monthly investments at (1+return)^(1/12)−1 with yearly step-up.<br>
+All calculator math is unit-tested against an independent Python reference before publish.</p></div>
+
+<h2>What this is not</h2>
+<div class="card"><p style="font-size:13.5px">Not investment advice, not a SEBI-registered research or advisory service, and not a guarantee. Scores are transparent arithmetic on public data — they describe the past and present. Distribution or advice to clients needs the appropriate SEBI registration.</p></div>
+<p class="note" id="meta"></p>
+</div>
+<script>nav('methodology.html')</script>
+<script>(async()=>{const m=await loadJSON('data/funds.json');$('#meta').textContent='Data generated '+m.asof+'. Funds dropped for staleness/short history: '+m.dropped.length+'. Risk-free rate used: '+(m.rf*100).toFixed(1)+'%.';})();</script>
+</body></html>

@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sector Outlook — WealthLens</title>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b1220">
+<link rel="icon" href="assets/icon-192.png"><link rel="stylesheet" href="css/app.css">
+</head><body>
+<script src="js/app.js"></script>
+<script>header('Sector outlook')</script>
+<div class="wrap">
+<h1>Which sectors have momentum</h1>
+<div class="sub" id="sub"></div>
+<div class="card insight" style="margin-bottom:14px"><b style="color:var(--acc2)">How to read this</b>
+<p style="margin-top:6px;font-size:13.5px">Outlook is evidence, not a prediction. Score combines 3m & 6m momentum (45%), relative strength vs Nifty (25%), 200-DMA trend (15%), low volatility (5%) and news tone (10%). “Strong” means the signals currently align — markets can change them any day.</p></div>
+<div class="grid g2" id="sec"></div>
+<h2>Sector news</h2>
+<div class="chips" id="nsec"></div>
+<div class="card" id="news"></div>
+<p class="note">Sector indices: NSE sectoral indices via Yahoo Finance (EOD). News tone: keyword count over headline feeds (ET, Moneycontrol, Mint) — direction only, not magnitude. See Methodology.</p>
+</div>
+<script>nav('sectors.html')</script>
+<script>
+let D,N,cur=null;
+function render(){
+ $('#sec').innerHTML=D.sectors.map(s=>`<div class="card">
+ <div style="display:flex;justify-content:space-between;align-items:center"><b>${s.sector}</b><span class="score ${scoreCls(s.score)}">${s.score}</span></div>
+ <div class="pill ${s.outlook==='Strong'?'pos':s.outlook==='Positive'?'pos':s.outlook==='Neutral'?'neu':'neg'}" style="display:inline-block;margin:6px 0;padding:3px 10px">${s.outlook}</div>
+ ${spark(s.spark)}
+ <div style="font-size:12px;margin-top:8px;display:grid;grid-template-columns:1fr 1fr;gap:4px">
+ <span class="mut">3m / 6m</span><b>${fmtPctS(s.r3m)} / ${fmtPctS(s.r6m)}</b>
+ <span class="mut">vs Nifty (3m)</span><b class="${cls(s.rs3m)}">${fmtPctS(s.rs3m)}</b>
+ <span class="mut">200-DMA</span><b class="${s.aboveMA200?'up':'dn'}">${s.aboveMA200?'Above':'Below'}</b>
+ <span class="mut">News tone</span><b class="${s.sent>0?'up':s.sent<0?'dn':'flat'}">${s.newsN?((s.sent>0?'+':'')+s.sent)+' ('+s.newsN+')':'—'}</b>
+ </div></div>`).join('');
+ const keys=Object.keys(N.sectors);
+ $('#nsec').innerHTML=keys.map(k=>`<div class="chip ${k===cur?'on':''}" onclick="cur='${k}';renderN()">${k} (${N.sectors[k].length})</div>`).join('')||'<div class="mut">No tagged sector news.</div>';
+ renderN();
+}
+function renderN(){const items=(N.sectors[cur]||[]);
+ $('#news').innerHTML=items.map(n=>`<div style="padding:9px 2px;border-bottom:1px solid #1a2338">
+ <a class="newstit" href="${n.url}" target="_blank" rel="noopener">${n.title}</a>
+ <div class="mut" style="margin-top:3px">${n.src} · ${ago(n.ts)} <span class="pill ${n.sent>0?'pos':n.sent<0?'neg':'neu'}" style="margin-left:6px">${n.sent>0?'positive':n.sent<0?'negative':'neutral'}</span></div></div>`).join('')||'<div class="mut" style="padding:8px">Pick a sector above.</div>';}
+(async()=>{[D,N]=await Promise.all(['data/sectors.json','data/news.json'].map(loadJSON));
+ $('#sub').textContent='As of '+D.asof+' · Nifty 3m '+fmtPctS(D.nifty3m);
+ cur=Object.keys(N.sectors)[0]||null;render();})();
+</script>
+</body></html>

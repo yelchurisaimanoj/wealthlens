@@ -1,0 +1,33 @@
+name: Daily data refresh
+on:
+  schedule:
+    - cron: '30 3 * * *'   # ~09:00 IST, after NAVs publish
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Fetch fund universe list
+        run: curl -sS --max-time 60 'https://api.mfapi.in/mf' -o pipeline/mf-all.json
+      - name: Run pipeline
+        run: |
+          python3 pipeline/select_funds.py
+          python3 -c "import json; print('\n'.join(str(p['code']) for p in json.load(open('pipeline/funds_plan.json'))))" > pipeline/all_codes.txt
+          bash pipeline/fetch_funds.sh pipeline/all_codes.txt || true
+          python3 pipeline/fetch_stocks.py || true
+          python3 pipeline/fetch_news.py || true
+          python3 pipeline/compute.py
+          python3 pipeline/compute_news.py
+          python3 pipeline/compute_stocks.py
+      - name: Commit updated data
+        run: |
+          git config user.name 'wealthlens-bot'
+          git config user.email 'bot@users.noreply.github.com'
+          git add data/ pipeline/funds_raw pipeline/stocks_raw pipeline/news_raw.json pipeline/funds_plan.json pipeline/mf-all.json
+          git commit -m 'chore: daily data refresh' || echo 'no changes'
+          git push

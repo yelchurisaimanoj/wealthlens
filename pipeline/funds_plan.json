@@ -1,0 +1,926 @@
+[
+ {
+  "code": 118825,
+  "name": "Mirae Asset Large Cap Fund - Direct Plan - Growth",
+  "category": "large_cap",
+  "curated": true
+ },
+ {
+  "code": 118632,
+  "name": "Nippon India Large Cap Fund - Direct Plan - Growth Option",
+  "category": "large_cap",
+  "curated": true
+ },
+ {
+  "code": 150187,
+  "name": "BARODA BNP PARIBAS LARGE CAP FUND - Direct Plan - Growth Option",
+  "category": "large_cap",
+  "curated": true
+ },
+ {
+  "code": 118617,
+  "name": "Edelweiss Large Cap Fund - Direct Plan - Growth",
+  "category": "large_cap",
+  "curated": true
+ },
+ {
+  "code": 119160,
+  "name": "Tata Large Cap Fund - Direct Plan - Growth Option",
+  "category": "large_cap",
+  "curated": true
+ },
+ {
+  "code": 120030,
+  "name": "HSBC Large Cap Fund - Direct Plan - Growth",
+  "category": "large_cap",
+  "curated": true
+ },
+ {
+  "code": 148507,
+  "name": "Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Direct Plan - GROWTH",
+  "category": "large_cap",
+  "curated": true
+ },
+ {
+  "code": 120490,
+  "name": "JM Large Cap Fund - Direct Plan - Growth Option",
+  "category": "large_cap",
+  "curated": true
+ },
+ {
+  "code": 118479,
+  "name": "BANDHAN LARGE CAP FUND - Direct Plan - Growth",
+  "category": "large_cap",
+  "curated": true
+ },
+ {
+  "code": 120267,
+  "name": "LIC MF Large Cap Fund - Direct Plan - Growth",
+  "category": "large_cap",
+  "curated": true
+ },
+ {
+  "code": 118269,
+  "name": "Canara Robeco Large Cap Fund - Direct Plan - GROWTH OPTION",
+  "category": "large_cap",
+  "curated": false
+ },
+ {
+  "code": 118344,
+  "name": "IDBI India Top 100 Equity Fund Growth Direct",
+  "category": "large_cap",
+  "curated": false
+ },
+ {
+  "code": 118531,
+  "name": "Franklin India Large Cap Fund - Direct Plan - Growth",
+  "category": "large_cap",
+  "curated": false
+ },
+ {
+  "code": 118643,
+  "name": "Reliance Focused Large Cap Fund - Direct Plan Growth Plan - Growth Option",
+  "category": "large_cap",
+  "curated": false
+ },
+ {
+  "code": 118870,
+  "name": "Taurus Large Cap Fund - Direct Plan - Growth",
+  "category": "large_cap",
+  "curated": false
+ },
+ {
+  "code": 119018,
+  "name": "HDFC Large Cap Fund - Direct Plan - Growth Option",
+  "category": "large_cap",
+  "curated": false
+ },
+ {
+  "code": 119133,
+  "name": "Groww Large Cap Fund - Direct Plan - Growth",
+  "category": "large_cap",
+  "curated": false
+ },
+ {
+  "code": 119148,
+  "name": "Navi Large Cap Equity Fund-Direct Plan-Growth Option",
+  "category": "large_cap",
+  "curated": false
+ },
+ {
+  "code": 119250,
+  "name": "DSP Large Cap Fund - Direct Plan - Growth",
+  "category": "large_cap",
+  "curated": false
+ },
+ {
+  "code": 119308,
+  "name": "L&T India Large Cap Fund - Direct Plan - Growth",
+  "category": "large_cap",
+  "curated": false
+ },
+ {
+  "code": 119367,
+  "name": "Baroda Large cap Fund - Plan B (Direct) - Growth Option",
+  "category": "large_cap",
+  "curated": false
+ },
+ {
+  "code": 119441,
+  "name": "Principal Emerging Bluechip Fund - Direct Plan - Growth Option",
+  "category": "large_cap",
+  "curated": false
+ },
+ {
+  "code": 122639,
+  "name": "Parag Parikh Flexi Cap Fund - Direct Plan - Growth",
+  "category": "flexi_cap",
+  "curated": true
+ },
+ {
+  "code": 118955,
+  "name": "HDFC Flexi Cap Fund - Direct Plan - Growth Option",
+  "category": "flexi_cap",
+  "curated": true
+ },
+ {
+  "code": 120843,
+  "name": "Quant Flexi Cap Fund - Direct Plan - Growth Option",
+  "category": "flexi_cap",
+  "curated": true
+ },
+ {
+  "code": 129046,
+  "name": "Motilal Oswal Flexi Cap Fund - Direct Plan - Growth",
+  "category": "flexi_cap",
+  "curated": true
+ },
+ {
+  "code": 118650,
+  "name": "Nippon India Multi Cap Fund - Direct Plan - Growth Option",
+  "category": "flexi_cap",
+  "curated": true
+ },
+ {
+  "code": 120823,
+  "name": "Quant Multi Cap Fund - Direct Plan - Growth Option",
+  "category": "flexi_cap",
+  "curated": true
+ },
+ {
+  "code": 149368,
+  "name": "HDFC Multi Cap Fund - Direct Plan - Growth Option",
+  "category": "flexi_cap",
+  "curated": true
+ },
+ {
+  "code": 149882,
+  "name": "SBI MultiCap Fund - Direct Plan - Growth",
+  "category": "flexi_cap",
+  "curated": true
+ },
+ {
+  "code": 141226,
+  "name": "Mahindra Manulife Multi Cap Fund - Direct Plan - Growth",
+  "category": "flexi_cap",
+  "curated": true
+ },
+ {
+  "code": 119076,
+  "name": "DSP Flexi Cap Fund - Direct Plan - Growth",
+  "category": "flexi_cap",
+  "curated": true
+ },
+ {
+  "code": 118535,
+  "name": "Franklin India Flexi Cap Fund - Direct Plan - Growth",
+  "category": "flexi_cap",
+  "curated": true
+ },
+ {
+  "code": 141925,
+  "name": "Axis Flexi Cap Fund - Direct Plan - Growth Option",
+  "category": "flexi_cap",
+  "curated": true
+ },
+ {
+  "code": 122389,
+  "name": "Motilal Oswal Focused Fund - Direct Plan - Growth",
+  "category": "flexi_cap",
+  "curated": true
+ },
+ {
+  "code": 147206,
+  "name": "Mirae Asset Focused Fund - Direct Plan - Growth",
+  "category": "flexi_cap",
+  "curated": true
+ },
+ {
+  "code": 118275,
+  "name": "Canara Robeco Flexi Cap Fund - Direct Plan - GROWTH OPTION",
+  "category": "flexi_cap",
+  "curated": false
+ },
+ {
+  "code": 118421,
+  "name": "Bandhan Focused Fund - Direct Plan - Growth",
+  "category": "flexi_cap",
+  "curated": false
+ },
+ {
+  "code": 118424,
+  "name": "BANDHAN Flexi Cap Fund - Direct Plan - Growth",
+  "category": "flexi_cap",
+  "curated": false
+ },
+ {
+  "code": 118564,
+  "name": "Franklin India Focused Equity Fund - Direct Plan - Growth",
+  "category": "flexi_cap",
+  "curated": false
+ },
+ {
+  "code": 118692,
+  "name": "Nippon India Focused Fund - Direct Plan - Growth Option",
+  "category": "flexi_cap",
+  "curated": false
+ },
+ {
+  "code": 118883,
+  "name": "Taurus Flexi Cap Fund - Direct Plan - Growth",
+  "category": "flexi_cap",
+  "curated": false
+ },
+ {
+  "code": 118927,
+  "name": "HDFC Focused Large-Cap Fund -Direct Plan - Growth Option",
+  "category": "flexi_cap",
+  "curated": false
+ },
+ {
+  "code": 118950,
+  "name": "HDFC Focused Fund - Direct Plan - Growth Option",
+  "category": "flexi_cap",
+  "curated": false
+ },
+ {
+  "code": 118668,
+  "name": "Nippon India Growth Mid Cap Fund - Direct Plan - Growth Option",
+  "category": "mid_cap",
+  "curated": true
+ },
+ {
+  "code": 140228,
+  "name": "Edelweiss Mid Cap Fund - Direct Plan - Growth",
+  "category": "mid_cap",
+  "curated": true
+ },
+ {
+  "code": 120841,
+  "name": "Quant Mid Cap Fund - Direct Plan - Growth Option",
+  "category": "mid_cap",
+  "curated": true
+ },
+ {
+  "code": 147445,
+  "name": "Mirae Asset Midcap Fund - Direct Plan - Growth",
+  "category": "mid_cap",
+  "curated": true
+ },
+ {
+  "code": 120505,
+  "name": "Axis Midcap Fund - Direct Plan - Growth Option",
+  "category": "mid_cap",
+  "curated": true
+ },
+ {
+  "code": 151036,
+  "name": "HSBC Midcap Fund - Direct Plan - Growth",
+  "category": "mid_cap",
+  "curated": true
+ },
+ {
+  "code": 119178,
+  "name": "Tata Mid Cap Fund - Direct Plan - Growth Option",
+  "category": "mid_cap",
+  "curated": true
+ },
+ {
+  "code": 142110,
+  "name": "Mahindra Manulife Mid Cap Fund - Direct Plan - Growth",
+  "category": "mid_cap",
+  "curated": true
+ },
+ {
+  "code": 119071,
+  "name": "DSP Midcap Fund - Direct Plan - Growth",
+  "category": "mid_cap",
+  "curated": true
+ },
+ {
+  "code": 119581,
+  "name": "Sundaram Mid Cap Fund - Direct Plan - GROWTH",
+  "category": "mid_cap",
+  "curated": true
+ },
+ {
+  "code": 118278,
+  "name": "Canara Robeco Large and Mid Cap Fund - Direct Plan - GROWTH OPTION",
+  "category": "mid_cap",
+  "curated": false
+ },
+ {
+  "code": 118419,
+  "name": "Bandhan Large & Mid Cap Fund - Direct Plan - Growth",
+  "category": "mid_cap",
+  "curated": false
+ },
+ {
+  "code": 118510,
+  "name": "Franklin India Large & Mid Cap Fund - Direct Plan - Growth",
+  "category": "mid_cap",
+  "curated": false
+ },
+ {
+  "code": 118533,
+  "name": "Franklin India Mid Cap Fund - Direct Plan - Growth",
+  "category": "mid_cap",
+  "curated": false
+ },
+ {
+  "code": 118678,
+  "name": "Nippon India Vision Large & Mid Cap Fund - Direct Plan - Growth Option",
+  "category": "mid_cap",
+  "curated": false
+ },
+ {
+  "code": 118834,
+  "name": "Mirae Asset Large & Midcap Fund - Direct Plan - Growth",
+  "category": "mid_cap",
+  "curated": false
+ },
+ {
+  "code": 118872,
+  "name": "Taurus Mid Cap Fund - Direct Plan - Growth",
+  "category": "mid_cap",
+  "curated": false
+ },
+ {
+  "code": 118989,
+  "name": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
+  "category": "mid_cap",
+  "curated": false
+ },
+ {
+  "code": 119202,
+  "name": "Tata Large & Mid Cap Fund - Direct Plan - Growth Option",
+  "category": "mid_cap",
+  "curated": false
+ },
+ {
+  "code": 119218,
+  "name": "DSP Large & Mid Cap Fund - Direct Plan - Growth",
+  "category": "mid_cap",
+  "curated": false
+ },
+ {
+  "code": 119350,
+  "name": "BANK OF INDIA LARGE & MID CAP FUND - Direct Plan - Growth",
+  "category": "mid_cap",
+  "curated": false
+ },
+ {
+  "code": 119397,
+  "name": "L&T Large and Midcap Fund-Direct Plan-Growth",
+  "category": "mid_cap",
+  "curated": false
+ },
+ {
+  "code": 118778,
+  "name": "Nippon India Small Cap Fund - Direct Plan - Growth Option",
+  "category": "small_cap",
+  "curated": true
+ },
+ {
+  "code": 120828,
+  "name": "Quant Small Cap Fund - Direct Plan - Growth Option",
+  "category": "small_cap",
+  "curated": true
+ },
+ {
+  "code": 125497,
+  "name": "SBI SMALL CAP FUND - Direct Plan - Growth",
+  "category": "small_cap",
+  "curated": true
+ },
+ {
+  "code": 130503,
+  "name": "HDFC Small Cap Fund - Direct Plan - Growth Option",
+  "category": "small_cap",
+  "curated": true
+ },
+ {
+  "code": 152237,
+  "name": "Motilal Oswal Small Cap Fund - Direct Plan - Growth",
+  "category": "small_cap",
+  "curated": true
+ },
+ {
+  "code": 125354,
+  "name": "Axis Small Cap Fund - Direct Plan - Growth Option",
+  "category": "small_cap",
+  "curated": true
+ },
+ {
+  "code": 120164,
+  "name": "Kotak Small Cap Fund - Direct Plan - Growth",
+  "category": "small_cap",
+  "curated": true
+ },
+ {
+  "code": 120069,
+  "name": "HSBC Small Cap Equity Fund - Growth Direct",
+  "category": "small_cap",
+  "curated": true
+ },
+ {
+  "code": 147946,
+  "name": "BANDHAN Small Cap Fund - Direct Plan - Growth",
+  "category": "small_cap",
+  "curated": true
+ },
+ {
+  "code": 145206,
+  "name": "Tata Small Cap Fund - Direct Plan - Growth Option",
+  "category": "small_cap",
+  "curated": true
+ },
+ {
+  "code": 146196,
+  "name": "Edelweiss Small Cap Fund - Direct Plan - Growth",
+  "category": "small_cap",
+  "curated": true
+ },
+ {
+  "code": 146130,
+  "name": "Canara Robeco Small Cap Fund - Direct Plan - GROWTH OPTION",
+  "category": "small_cap",
+  "curated": true
+ },
+ {
+  "code": 119212,
+  "name": "DSP Small Cap Fund - Direct Plan - Growth",
+  "category": "small_cap",
+  "curated": true
+ },
+ {
+  "code": 119588,
+  "name": "Sundaram Small Cap Fund - Direct Plan - GROWTH",
+  "category": "small_cap",
+  "curated": true
+ },
+ {
+  "code": 148618,
+  "name": "UTI Small Cap Fund - Direct Plan - Growth",
+  "category": "small_cap",
+  "curated": true
+ },
+ {
+  "code": 118525,
+  "name": "Franklin India Small Cap Fund - Direct Plan - Growth",
+  "category": "small_cap",
+  "curated": false
+ },
+ {
+  "code": 119556,
+  "name": "Aditya Birla Sun Life Small Cap Fund - Direct Plan - GROWTH",
+  "category": "small_cap",
+  "curated": false
+ },
+ {
+  "code": 119589,
+  "name": "Sundaram Small Cap Fund - Direct Plan - GROWTH",
+  "category": "small_cap",
+  "curated": false
+ },
+ {
+  "code": 119869,
+  "name": "JPMorgan India Mid and Small Cap Fund - Direct Plan - Growth Option",
+  "category": "small_cap",
+  "curated": false
+ },
+ {
+  "code": 120077,
+  "name": "HSBC - Small Cap Fund - Growth Direct",
+  "category": "small_cap",
+  "curated": false
+ },
+ {
+  "code": 120591,
+  "name": "ICICI Prudential Small Cap Fund - Direct Plan - Growth",
+  "category": "small_cap",
+  "curated": false
+ },
+ {
+  "code": 129649,
+  "name": "Union Small Cap Fund - Direct Plan - Growth Option",
+  "category": "small_cap",
+  "curated": false
+ },
+ {
+  "code": 120503,
+  "name": "Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 135781,
+  "name": "Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 120847,
+  "name": "Quant ELSS Tax Saver Fund - Direct Plan - Growth Option",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 119060,
+  "name": "HDFC ELSS - Tax Saver Fund - Direct Plan - Growth Option",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 119773,
+  "name": "Kotak ELSS Tax Saver Fund - Direct Plan - Growth",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 133386,
+  "name": "Motilal Oswal ELSS Tax Saver Fund - Direct Plan - Growth",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 147481,
+  "name": "Parag Parikh ELSS Tax Saver Fund - Direct Plan - Growth",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 120592,
+  "name": "ICICI Prudential ELSS - Tax Saver Fund - Direct Plan - Growth",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 118540,
+  "name": "Franklin India ELSS Tax Saver Fund - Direct Plan - Growth",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 118803,
+  "name": "Nippon India ELSS Tax Saver Fund - Direct Plan - Growth Option",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 132756,
+  "name": "Tata ELSS - Tax Saver Fund - Direct Plan - Growth Option",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 151078,
+  "name": "HSBC ELSS Tax saver Fund - Direct Plan - Growth",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 118285,
+  "name": "Canara Robeco ELSS - Tax Saver Fund - Direct Plan - GROWTH OPTION",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 120416,
+  "name": "Invesco India ELSS Tax Saver Fund - Direct Plan - Growth",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 139781,
+  "name": "Mahindra Manulife ELSS Tax Saver Fund - Direct Plan - Growth",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 118473,
+  "name": "BANDHAN ELSS - Tax Saver Fund - Direct Plan - Growth",
+  "category": "elss",
+  "curated": true
+ },
+ {
+  "code": 111549,
+  "name": "Quantum ELSS Tax Saver Fund - Direct Plan - Growth Option",
+  "category": "elss",
+  "curated": false
+ },
+ {
+  "code": 118620,
+  "name": "Edelweiss ELSS Tax Saver Fund - Direct Plan - Growth",
+  "category": "elss",
+  "curated": false
+ },
+ {
+  "code": 118866,
+  "name": "Taurus ELSS Tax Saver Fund - Direct Plan - Growth",
+  "category": "elss",
+  "curated": false
+ },
+ {
+  "code": 119242,
+  "name": "DSP ELSS Tax Saver Fund - Direct Plan - Growth",
+  "category": "elss",
+  "curated": false
+ },
+ {
+  "code": 119307,
+  "name": "Union ELSS Tax Saver Fund (Formerly Union Tax Saver (ELSS) Fund - Direct Plan - Growth Option",
+  "category": "elss",
+  "curated": false
+ },
+ {
+  "code": 119351,
+  "name": "BANK OF INDIA ELSS TAX SAVER FUND - Direct Plan - Growth",
+  "category": "elss",
+  "curated": false
+ },
+ {
+  "code": 120377,
+  "name": "ICICI Prudential Balanced Advantage Fund - Direct Plan - Growth",
+  "category": "hybrid",
+  "curated": true
+ },
+ {
+  "code": 118968,
+  "name": "HDFC Balanced Advantage Fund - Direct Plan - Growth Option",
+  "category": "hybrid",
+  "curated": true
+ },
+ {
+  "code": 149134,
+  "name": "SBI Balanced Advantage Fund - Direct Plan - Growth",
+  "category": "hybrid",
+  "curated": true
+ },
+ {
+  "code": 144335,
+  "name": "Kotak Balanced Advantage Fund - Direct Plan - Growth Option",
+  "category": "hybrid",
+  "curated": true
+ },
+ {
+  "code": 118615,
+  "name": "Edelweiss Balanced Advantage Fund - Direct Plan - Growth",
+  "category": "hybrid",
+  "curated": true
+ },
+ {
+  "code": 118736,
+  "name": "Nippon India Balanced Advantage Fund - Direct Plan - Growth Option",
+  "category": "hybrid",
+  "curated": true
+ },
+ {
+  "code": 146010,
+  "name": "Tata Balanced Advantage Fund - Direct Plan - Growth Option",
+  "category": "hybrid",
+  "curated": true
+ },
+ {
+  "code": 141642,
+  "name": "Axis Balanced Advantage Fund - Direct Plan - Growth Option",
+  "category": "hybrid",
+  "curated": true
+ },
+ {
+  "code": 150470,
+  "name": "Mirae Asset Balanced Advantage Fund - Direct Plan - Growth",
+  "category": "hybrid",
+  "curated": true
+ },
+ {
+  "code": 139872,
+  "name": "Motilal Oswal Balanced Advantage Fund - Direct Plan - Growth",
+  "category": "hybrid",
+  "curated": true
+ },
+ {
+  "code": 126393,
+  "name": "DSP Dynamic Asset Allocation Fund - Direct Plan - Growth",
+  "category": "hybrid",
+  "curated": true
+ },
+ {
+  "code": 150481,
+  "name": "Franklin India Balanced Advantage Fund - Direct Plan - Growth",
+  "category": "hybrid",
+  "curated": true
+ },
+ {
+  "code": 118272,
+  "name": "Canara Robeco Aggressive Hybrid Fund - Direct Plan - GROWTH OPTION",
+  "category": "hybrid",
+  "curated": false
+ },
+ {
+  "code": 118485,
+  "name": "Bandhan Aggressive Hybrid Passive FOF - Direct Plan - Growth",
+  "category": "hybrid",
+  "curated": false
+ },
+ {
+  "code": 118543,
+  "name": "Franklin India Dynamic Asset Allocation Active Fund of Funds - Direct Plan - Growth",
+  "category": "hybrid",
+  "curated": false
+ },
+ {
+  "code": 118546,
+  "name": "Franklin India Aggressive Hybrid Fund - Direct Plan - Growth",
+  "category": "hybrid",
+  "curated": false
+ },
+ {
+  "code": 118624,
+  "name": "Edelweiss Aggressive Hybrid Fund - Direct Plan - growth",
+  "category": "hybrid",
+  "curated": false
+ },
+ {
+  "code": 118794,
+  "name": "Nippon India Aggressive Hybrid Fund (Existing Number of Segregated Portfolios - 2) - Direct Plan - Growth Option",
+  "category": "hybrid",
+  "curated": false
+ },
+ {
+  "code": 119019,
+  "name": "DSP Aggressive Hybrid Fund - Direct Plan - Growth",
+  "category": "hybrid",
+  "curated": false
+ },
+ {
+  "code": 119053,
+  "name": "Tata Aggressive Hybrid Fund - Direct Plan - Growth Option",
+  "category": "hybrid",
+  "curated": false
+ },
+ {
+  "code": 119062,
+  "name": "HDFC Aggressive Hybrid Fund - Direct Plan - Growth Option",
+  "category": "hybrid",
+  "curated": false
+ },
+ {
+  "code": 119298,
+  "name": "L&T Balanced Advantage Fund-Direct Plan-Growth",
+  "category": "hybrid",
+  "curated": false
+ },
+ {
+  "code": 120716,
+  "name": "UTI Nifty 50 Index Fund - Direct Plan - Growth",
+  "category": "index",
+  "curated": true
+ },
+ {
+  "code": 118741,
+  "name": "Nippon India Index Fund - Nifty 50 Plan - Direct Plan - Growth Option",
+  "category": "index",
+  "curated": true
+ },
+ {
+  "code": 147794,
+  "name": "Motilal Oswal Nifty 50 Index Fund - Direct Plan - Growth",
+  "category": "index",
+  "curated": true
+ },
+ {
+  "code": 118482,
+  "name": "BANDHAN Nifty 50 Index Fund - Direct Plan - Growth",
+  "category": "index",
+  "curated": true
+ },
+ {
+  "code": 146376,
+  "name": "DSP Nifty 50 Index Fund - Direct Plan - Growth",
+  "category": "index",
+  "curated": true
+ },
+ {
+  "code": 118347,
+  "name": "IDBI NIFTY 50  Index Fund Growth Direct",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 118581,
+  "name": "Franklin India NSE Nifty 50 Index Fund - Direct Plan - Growth",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 118881,
+  "name": "Taurus Nifty 50 Index Fund - Direct Plan - Growth",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 119063,
+  "name": "HDFC Nifty 50 Index Fund - Direct Plan - Growth Option",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 119648,
+  "name": "Aditya Birla Sun Life Nifty 50 Index Fund - Direct Plan - GROWTH",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 120307,
+  "name": "LIC MF Nifty 50 Index Fund - Direct Plan - Growth",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 141877,
+  "name": "DSP Nifty 50 Equal Weight Index Fund - Direct Plan - Growth",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 147625,
+  "name": "Motilal Oswal Nifty 500 Index Fund - Direct Plan - Growth",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 148360,
+  "name": "L&T Nifty 50 Index Fund - Direct Plan - Growth",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 148363,
+  "name": "L&T Next Nifty 50 Index Fund - Direct Plan - Growth Option",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 148721,
+  "name": "Nippon India Nifty 50 Value 20 Index Fund - Direct Plan - Growth Option",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 148962,
+  "name": "Aditya Birla Sun Life Nifty 50 Equal Weight index Fund - Direct Plan - GROWTH",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 148978,
+  "name": "Kotak Nifty 50 Index Fund - Direct Plan - Growth",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 149039,
+  "name": "Navi Nifty 50 Index Fund - Direct Plan - Growth",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 149107,
+  "name": "HDFC NIFTY50 Equal Weight Index Fund - Direct Plan - Growth Option",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 149250,
+  "name": "Edelweiss Nifty 50 Index Fund - Direct Plan - Growth",
+  "category": "index",
+  "curated": false
+ },
+ {
+  "code": 149373,
+  "name": "Axis Nifty 50 Index Fund - Direct Plan - Growth Option",
+  "category": "index",
+  "curated": false
+ }
+]

@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Stock Screener — WealthLens</title>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b1220">
+<link rel="icon" href="assets/icon-192.png"><link rel="stylesheet" href="css/app.css">
+</head><body>
+<script src="js/app.js"></script>
+<script>header('Multi-factor stock screener')</script>
+<div class="wrap">
+<h1>Top stock ideas</h1>
+<div class="sub" id="sub"></div>
+<div class="chips" id="presets"></div>
+<div class="chips" id="secfilter"></div>
+<div class="card" style="padding:6px 10px;overflow-x:auto"><table class="t" id="tbl"></table></div>
+<p class="note">Score = 40% momentum (12-1 month) · 30% quality (ROE, margins, low debt) · 15% value (PE, PB) · 15% trend & stability. Presets re-weight live. Universe: ~90 liquid NSE large caps. Prices EOD from Yahoo Finance. Not investment advice.</p>
+</div>
+<div class="scrim" id="scrim" onclick="closeD()"></div><div class="drawer" id="drawer"></div>
+<script>nav('stocks.html')</script>
+<script>
+let S=[],cur={m:.4,q:.3,v:.15,t:.15},sec='All',sortK='score',dir=-1;
+const PRESETS={Balanced:{m:.4,q:.3,v:.15,t:.15},Momentum:{m:.7,q:.1,v:.05,t:.15},Quality:{m:.15,q:.55,v:.1,t:.2},Value:{m:.15,q:.2,v:.5,t:.15}};
+function resc(s){const p=[];const m=s.p_mom!=null?[s.p_mom,cur.m]:null;
+ const mom=s.p_mom==null?null:.6*s.p_mom+.4*s.p_r3; if(mom!=null)p.push([mom,cur.m]);
+ const ql=[s.p_roe,s.p_mg,s.p_de==null?null:100-s.p_de].filter(x=>x!=null); if(ql.length)p.push([ql.reduce((a,b)=>a+b)/ql.length,cur.q]);
+ const va=[s.p_pe==null?null:100-s.p_pe,s.p_pb==null?null:100-s.p_pb].filter(x=>x!=null); if(va.length)p.push([va.reduce((a,b)=>a+b)/va.length,cur.v]);
+ p.push([.5*(s.aboveMA200?100:0)+.5*(100-(s.p_vol||50)),cur.t]);
+ const tw=p.reduce((a,x)=>a+x[1],0); return Math.round(p.reduce((a,x)=>a+x[0]*x[1],0)/tw*10)/10;}
+function render(){
+ $('#presets').innerHTML=Object.keys(PRESETS).map(k=>`<div class="chip ${JSON.stringify(PRESETS[k])===JSON.stringify(cur)?'on':''}" onclick="cur=PRESETS['${k}'];render()">${k}</div>`).join('');
+ const secs=['All',...new Set(S.map(s=>s.sector))];
+ $('#secfilter').innerHTML=secs.map(x=>`<div class="chip ${x===sec?'on':''}" onclick="sec='${x}';render()">${x}</div>`).join('');
+ let rows=S.map(s=>({...s,sc:resc(s)})); if(sec!=='All')rows=rows.filter(s=>s.sector===sec);
+ rows.sort((a,b)=>{const va=sortK==='score'?a.sc:a[sortK],vb=sortK==='score'?b.sc:b[sortK];return(va==null?1e9:va)-(vb==null?1e9:vb)?((va??-1e9)<(vb??-1e9)?-dir:dir):0;});
+ const H=[['name','Stock'],['price','Price'],['r12m','1y'],['mom121','Mom'],['pe','PE'],['roe','ROE'],['score','Score']];
+ $('#tbl').innerHTML='<tr>'+H.map(([k,t])=>`<th onclick="dir=sortK==='${k}'?-dir:-1;sortK='${k}';render()">${t}${sortK===k?(dir<0?' ▾':' ▴'):''}</th>`).join('')+'</tr>'+
+ rows.slice(0,60).map(s=>`<tr class="row" onclick="detail('${s.sym}')"><td><b>${s.name.replace(/ Limited| Ltd\.?/,'')}</b><br><span class="mut">${s.sector}</span></td>
+ <td>${fmtNum(s.price)}</td><td class="${cls(s.r12m)}">${fmtPctS(s.r12m)}</td><td class="${cls(s.mom121)}">${fmtPctS(s.mom121)}</td>
+ <td>${s.pe??'—'}</td><td>${s.roe!=null?fmtPct(s.roe):'—'}</td><td><span class="score ${scoreCls(s.sc)}">${s.sc}</span></td></tr>`).join('');
+}
+window.detail=sym=>{const s=S.find(x=>x.sym===sym);const sc=resc(s);
+ $('#drawer').innerHTML=`<div style="display:flex;justify-content:space-between;align-items:start"><div>
+ <h1 style="margin:0">${s.name.replace(/ Limited| Ltd\.?/,'')}</h1><div class="mut">${s.sector} · ${s.sym} · ${fmtCr(s.mcap)}</div></div>
+ <span class="score ${scoreCls(sc)}" style="font-size:18px;min-width:52px;height:32px">${sc}</span></div>
+ ${spark(s.spark,{h:60})}
+ <div class="grid g3" style="margin-top:10px">
+ <div class="card"><div class="mut">Price</div><b>${fmtNum(s.price)}</b><br><span class="${cls(s.r1m)}">${fmtPctS(s.r1m)} 1m</span></div>
+ <div class="card"><div class="mut">12-1 mom</div><b class="${cls(s.mom121)}">${fmtPctS(s.mom121)}</b></div>
+ <div class="card"><div class="mut">52w high</div><b class="${cls(s.dist52w)}">${fmtPctS(s.dist52w)}</b></div>
+ <div class="card"><div class="mut">PE / PB</div><b>${s.pe??'—'} / ${s.pb??'—'}</b></div>
+ <div class="card"><div class="mut">ROE</div><b>${s.roe!=null?fmtPct(s.roe):'—'}</b></div>
+ <div class="card"><div class="mut">Debt/Equity</div><b>${s.de!=null?(s.de/100).toFixed(2):'—'}</b></div>
+ <div class="card"><div class="mut">Margin</div><b>${s.margin!=null?fmtPct(s.margin):'—'}</b></div>
+ <div class="card"><div class="mut">Beta</div><b>${s.beta??'—'}</b></div>
+ <div class="card"><div class="mut">Above 200-DMA</div><b class="${s.aboveMA200?'up':'dn'}">${s.aboveMA200?'Yes':'No'}</b></div>
+ </div><p class="note">EOD data · Yahoo Finance · ${s.asof}. Fundamentals: trailing. <a href="news.html">Related news →</a></p>
+ <button class="btn ghost" onclick="closeD()">Close</button>`;
+ $('#scrim').classList.add('open');$('#drawer').classList.add('open');};
+window.closeD=()=>{$('#scrim').classList.remove('open');$('#drawer').classList.remove('open')};
+(async()=>{
+ const d=await loadJSON('data/stocks.json');S=d.stocks;
+ $('#sub').textContent='As of '+d.asof+' · '+S.length+' stocks scored';
+ // precompute percentiles client-side from stored score inputs
+ const pct=(arr,v)=>{const g=arr.filter(x=>x!=null).sort((a,b)=>a-b);if(g.length<2)return v==null?null:50;
+  let i=0;while(i<g.length&&g[i]<v)i++;return v==null?null:100*i/(g.length-1);};
+ for(const k of['mom121','r3m','roe','margin','de','pe','pb','vol']){const arr=S.map(s=>k==='margin'?s.margin:s[k==='mg'?'margin':k]);}
+ S.forEach(s=>{s.p_mom=pct(S.map(x=>x.mom121),s.mom121);s.p_r3=pct(S.map(x=>x.r3m),s.r3m);
+  s.p_roe=pct(S.map(x=>x.roe),s.roe);s.p_mg=pct(S.map(x=>x.margin),s.margin);
+  s.p_de=pct(S.map(x=>x.de),s.de);s.p_pe=pct(S.map(x=>x.pe),s.pe);s.p_pb=pct(S.map(x=>x.pb),s.pb);s.p_vol=pct(S.map(x=>x.vol),s.vol);});
+ render();
+ if(location.hash)detail(location.hash.slice(1));
+})();
+</script>
+</body></html>

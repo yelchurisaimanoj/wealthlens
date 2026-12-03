@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fund Rankings — WealthLens</title>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b1220">
+<link rel="icon" href="assets/icon-192.png"><link rel="stylesheet" href="css/app.css">
+</head><body>
+<script src="js/app.js"></script>
+<script>header('Mutual fund rankings')</script>
+<div class="wrap">
+<h1>Top mutual funds</h1>
+<div class="sub" id="sub"></div>
+<div class="chips" id="cats"></div>
+<div class="card" style="padding:6px 10px;overflow-x:auto"><table class="t" id="tbl"></table></div>
+<p class="note">Score = 30% risk-adjusted (Sharpe + Sortino) · 25% consistency (rolling 1y vs category median) · 25% returns (1/3/5y CAGR) · 20% drawdown control. Direct plans, growth option. NAV history: AMFI via MFAPI, refreshed daily. Not investment advice.</p>
+</div>
+<div class="scrim" id="scrim" onclick="closeD()"></div><div class="drawer" id="drawer"></div>
+<script>nav('funds.html')</script>
+<script>
+let D=null,cat=null,sortK='score',dir=-1;const CATS={flexi_cap:'Flexi & Multi',large_cap:'Large Cap',mid_cap:'Mid Cap',small_cap:'Small Cap',elss:'ELSS',hybrid:'Hybrid/BAF',index:'Index (Nifty 50)'};
+function rows(){let r=(D.categories[cat]||[]).slice();r.sort((a,b)=>{const va=a[sortK],vb=b[sortK];return((va??-1e9)<(vb??-1e9)?-dir:dir);});return r;}
+function render(){
+ $('#cats').innerHTML=Object.entries(CATS).map(([k,v])=>`<div class="chip ${k===cat?'on':''}" onclick="cat='${k}';render()">${v} (${(D.categories[k]||[]).length})</div>`).join('');
+ const H=[['name','Fund'],['cagr3','3y'],['sharpe3','Sharpe'],['maxdd3','Max DD'],['consist','Consist.'],['score','Score']];
+ $('#tbl').innerHTML='<tr>'+H.map(([k,t])=>`<th onclick="dir=sortK==='${k}'?-dir:-1;sortK='${k}';render()">${t}${sortK===k?(dir<0?' ▾':' ▴'):''}</th>`).join('')+'</tr>'+
+ rows().map(f=>`<tr class="row" onclick="detail(${f.code})"><td><b>${f.name}</b><br><span class="mut">${f.amc.replace(' Mutual Fund','')}</span></td>
+ <td class="${cls(f.cagr3)}">${fmtPctS(f.cagr3)}</td><td>${f.sharpe3??'—'}</td><td class="dn">${fmtPct(f.maxdd3)}</td>
+ <td>${f.consist!=null?fmtPct(f.consist,0):'—'}</td><td><span class="score ${scoreCls(f.score)}">${f.score}</span></td></tr>`).join('');
+}
+window.detail=async code=>{const f=(D.categories[cat]||[]).find(x=>x.code===code);
+ $('#drawer').innerHTML=`<div style="display:flex;justify-content:space-between;align-items:start"><div>
+ <h1 style="margin:0;font-size:19px">${f.name}</h1><div class="mut">${f.amc} · ${CATS[f.category]}</div></div>
+ <span class="score ${scoreCls(f.score)}" style="font-size:18px;min-width:52px;height:32px">${f.score}</span></div>
+ <div class="mut" style="margin-top:4px">NAV ₹${f.nav} · ${f.navDate} <span id="live"></span></div>
+ ${spark(f.spark,{h:60})}
+ <div class="grid g3" style="margin-top:10px">
+ <div class="card"><div class="mut">1y CAGR</div><b class="${cls(f.cagr1)}">${fmtPctS(f.cagr1)}</b></div>
+ <div class="card"><div class="mut">3y CAGR</div><b class="${cls(f.cagr3)}">${fmtPctS(f.cagr3)}</b></div>
+ <div class="card"><div class="mut">5y CAGR</div><b class="${cls(f.cagr5)}">${fmtPctS(f.cagr5)}</b></div>
+ <div class="card"><div class="mut">Sharpe</div><b>${f.sharpe3??'—'}</b></div>
+ <div class="card"><div class="mut">Sortino</div><b>${f.sortino3??'—'}</b></div>
+ <div class="card"><div class="mut">Max drawdown</div><b class="dn">${fmtPct(f.maxdd3)}</b></div>
+ <div class="card"><div class="mut">Rolling 1y median</div><b class="${cls(f.roll1yMed)}">${fmtPctS(f.roll1yMed)}</b></div>
+ <div class="card"><div class="mut">Rolling 1y positive</div><b>${f.roll1yPos!=null?fmtPct(f.roll1yPos,0):'—'}</b></div>
+ <div class="card"><div class="mut">Consistency</div><b>${f.consist!=null?fmtPct(f.consist,0):'—'}</b></div>
+ <div class="card"><div class="mut">Up capture</div><b>${f.upCap??'—'}</b></div>
+ <div class="card"><div class="mut">Down capture</div><b class="${f.downCap!=null&&f.downCap<100?'up':''}">${f.downCap??'—'}</b></div>
+ <div class="card"><div class="mut">Volatility (3y)</div><b>${fmtPct(f.vol3)}</b></div>
+ </div>
+ <div class="legend"><span><i style="background:var(--acc2)"></i>12m NAV path (rebased to 100)</span></div>
+ <p class="note">Consistency = % of rolling 1-year windows beating category median. Capture ratios vs Nifty 50 (price index) over 3y. Down capture under 100 = falls less than index. <a href="methodology.html">Methodology →</a></p>
+ <button class="btn ghost" onclick="closeD()">Close</button>`;
+ $('#scrim').classList.add('open');$('#drawer').classList.add('open');
+ try{const r=await fetch('https://api.mfapi.in/mf/'+code+'/latest');const j=await r.json();
+  const d=j.data&&j.data[0]; if(d)$('#live').innerHTML=` · <span class="up">live check ₹${d.nav} (${d.date})</span>`;}catch(e){}
+};
+window.closeD=()=>{$('#scrim').classList.remove('open');$('#drawer').classList.remove('open')};
+(async()=>{D=await loadJSON('data/funds.json');cat=Object.keys(CATS)[0];
+ $('#sub').textContent='NAVs as of '+D.asof+' · '+Object.values(D.categories).flat().length+' funds scored';
+ render();if(location.hash){const c=+location.hash.slice(1);for(const k of Object.keys(CATS)){if((D.categories[k]||[]).some(x=>x.code===c)){cat=k;render();detail(c);break;}}}
+})();
+</script>
+</body></html>
