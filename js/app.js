@@ -19,7 +19,7 @@ function spark(data,{w=120,h=44,color}={}){
     <path d="${d} L${w},${h} L0,${h} Z" fill="url(#${gid})"/><path d="${d}" fill="none" stroke="${c}" stroke-width="1.8"/></svg>`;
 }
 async function loadJSON(p){const r=await fetch(p+'?v='+BUILD);return r.json();}
-const BUILD='1';
+const BUILD='2';
 function nav(page){
   const items=[['index.html','⌂','Home'],['stocks.html','▲','Stocks'],['funds.html','◆','Funds'],['sectors.html','▦','Sectors'],['goals.html','◎','Goals'],['news.html','≡','News']];
   document.write(`<nav class="tabs">${items.map(([h,i,t])=>`<a href="${h}" class="${location.pathname.endsWith(h)||(page===h)?'on':''}"><span>${i}</span>${t}</a>`).join('')}</nav>`);
