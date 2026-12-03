@@ -3,7 +3,8 @@
 plus index histories for benchmarks and sectors. Saves raw JSON per symbol."""
 import json, os, subprocess, sys, time
 
-OUT = '/home/sandbox/wealthlens/pipeline/stocks_raw'
+import os as _os
+OUT = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'stocks_raw')
 os.makedirs(OUT, exist_ok=True)
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126 Safari/537.36'
 

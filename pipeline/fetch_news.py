@@ -74,7 +74,7 @@ def main():
         k = re.sub(r'\W+', '', it['title'].lower())[:60]
         if k in seen: continue
         seen.add(k); ded.append(it)
-    json.dump({'items': ded[:120]}, open('/home/sandbox/wealthlens/pipeline/news_raw.json', 'w'), indent=1)
+    json.dump({'items': ded[:120]}, open(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'news_raw.json'), 'w'), indent=1)
     print('total kept', len(ded[:120]))
 
 if __name__ == '__main__':
