@@ -9,7 +9,7 @@ FEEDS = {
   'Moneycontrol Markets': 'https://www.moneycontrol.com/rss/marketreports.xml',
   'Moneycontrol Latest': 'https://www.moneycontrol.com/rss/latestnews.xml',
   'Mint Markets': 'https://www.livemint.com/rss/markets',
-  'Business Standard Markets': 'https://www.business-standard.com/rss/markets-106.rss',
+  'Hindu BusinessLine Markets': 'https://www.thehindubusinessline.com/markets/feeder/default.rss',
 }
 POS = set('rally rallies surge surges soar soars jump jumps gain gains rise rises record high beat beats upbeat growth upgrade upgrades bullish profit profits strong rebound recover recovers buy boost boosts outperform expansion dividend positive robust breakout'.split())
 NEG = set('fall falls fell slump slumps crash crashes drop drops decline declines plunge plunges weak loss losses miss misses downgrade downgrades bearish sell selloff slump concern concerns risk risks negative warning crisis cut cuts fraud default inflation fear fears'.split())

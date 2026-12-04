@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Shape fetched news into news.json: market feed, per-sector, per-stock, sentiment."""
-import json, datetime
+import json, datetime, os as _os
 from collections import defaultdict
+P = _os.path.dirname(_os.path.abspath(__file__))
 SITE=P+'/../data'
 raw=json.load(open(f'{P}/news_raw.json'))['items']
 mk=[{'src':i['src'],'title':i['title'],'url':i['url'],'ts':i['ts'],'sent':i['sent']} for i in raw[:30]]
