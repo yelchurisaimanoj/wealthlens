@@ -74,7 +74,7 @@ window.detail=sym=>{const s=S.find(x=>x.sym===sym);const sc=resc(s);
 window.closeD=()=>{$('#scrim').classList.remove('open');$('#drawer').classList.remove('open')};
 (async()=>{
  const d=await loadJSON('data/stocks.json');S=d.stocks;
- $('#sub').textContent='As of '+d.asof+' · '+S.length+' stocks scored';
+ $('#sub').textContent='Closes as of '+(d.closeDate||d.asof)+' · scored '+d.asof+' · '+S.length+' stocks scored';
  // precompute percentiles client-side from stored score inputs
  const pct=(arr,v)=>{const g=arr.filter(x=>x!=null).sort((a,b)=>a-b);if(g.length<2)return v==null?null:50;
   let i=0;while(i<g.length&&g[i]<v)i++;return v==null?null:100*i/(g.length-1);};

@@ -156,5 +156,6 @@ for s in stocks:
     t_=.5*(100 if s['aboveMA200'] else 0)+.5*(100-(vl[s['sym']] or 50)); parts.append((t_,.15))
     tw=sum(w for _,w in parts); s['score']=round(sum(v*w for v,w in parts)/tw,1)
 stocks.sort(key=lambda x:-x['score'])
-json.dump({'asof':datetime.date.today().isoformat(),'stocks':stocks},open(f'{SITE}/stocks.json','w'))
+close_dates=[s['closeDate'] for s in stocks if s.get('closeDate')]
+json.dump({'asof':datetime.date.today().isoformat(),'closeDate':max((s['asof'] for s in stocks), default=None),'stocks':stocks},open(f'{SITE}/stocks.json','w'))
 print('stocks kept',len(stocks),'| sectors',len(sec_rows))

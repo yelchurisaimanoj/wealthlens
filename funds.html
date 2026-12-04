@@ -64,7 +64,8 @@ window.detail=async code=>{const f=(D.categories[cat]||[]).find(x=>x.code===code
 };
 window.closeD=()=>{$('#scrim').classList.remove('open');$('#drawer').classList.remove('open')};
 (async()=>{D=await loadJSON('data/funds.json');cat=Object.keys(CATS)[0];
- $('#sub').textContent='NAVs as of '+D.asof+' · '+Object.values(D.categories).flat().length+' funds scored';
+ const nd=D.navDates||{};
+ $('#sub').textContent='NAVs '+(nd.min||'?')+' to '+(nd.max||'?')+' · rankings refreshed '+D.asof+' · '+Object.values(D.categories).flat().length+' funds scored';
  render();if(location.hash){const c=+location.hash.slice(1);for(const k of Object.keys(CATS)){if((D.categories[k]||[]).some(x=>x.code===c)){cat=k;render();detail(c);break;}}}
 })();
 </script>

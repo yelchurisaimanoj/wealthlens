@@ -247,7 +247,10 @@ if __name__ == '__main__':
             f['score'] = round(sum(v * w for v, w in parts) / tw, 1) if tw else None
             for k in list(f):
                 if k.startswith('p_'): del f[k]
+    nav_dates = sorted({f['navDate'] for f in funds if f.get('navDate')})
     json.dump({'asof': asof.isoformat(), 'rf': RF,
+               'navDates': {'min': nav_dates[0] if nav_dates else None,
+                            'max': nav_dates[-1] if nav_dates else None},
                'categories': {c: cfg for c, cfg in
                    ((c, sorted(v, key=lambda x: -(x['score'] or 0))) for c, v in by_cat.items())},
                'dropped': dropped},

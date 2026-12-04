@@ -39,12 +39,44 @@ def main():
                         'https://fc.yahoo.com', '-o', '/dev/null'])
     crumb = curl('https://query2.finance.yahoo.com/v1/test/getcrumb', cookie=jar).strip()
     print('crumb ok' if crumb and '{' not in crumb else 'CRUMB FAIL', repr(crumb[:12]))
+
+    # indices first: their latest trading date marks how fresh stock caches must be
+    idx = {}
+    latest_idx_date = None
+    import datetime as _dt
+    for sym, name in INDICES.items():
+        ch = curl(f'https://query2.finance.yahoo.com/v8/finance/chart/{sym.replace("^", "%5E")}?range=3y&interval=1d')
+        try:
+            cj = json.loads(ch); assert cj['chart']['result']
+            idx[sym] = {'name': name, 'chart': cj}
+            if sym == '^NSEI':
+                ts = cj['chart']['result'][0]['timestamp']
+                latest_idx_date = _dt.datetime.utcfromtimestamp(ts[-1]).date()
+            print('index ok', sym)
+        except Exception:
+            print('index FAIL', sym)
+        time.sleep(0.4)
+    json.dump(idx, open(os.path.join(OUT, '_indices.json'), 'w'))
+    print('latest index close:', latest_idx_date)
+
+    def cache_date(fp):
+        try:
+            ts = json.load(open(fp))['chart']['chart']['result'][0]['timestamp']
+            return _dt.datetime.utcfromtimestamp(ts[-1]).date()
+        except Exception:
+            return None
+
     fails = []
     todo = [s + '.NS' for s in STOCKS]
     for i, sym in enumerate(todo):
         f = os.path.join(OUT, sym.replace('.NS', '') + '.json')
         if os.path.exists(f) and os.path.getsize(f) > 500:
-            continue
+            cd = cache_date(f)
+            if cd is not None and latest_idx_date is not None and cd >= latest_idx_date:
+                continue
+            if cd is not None and latest_idx_date is None and (  # no index ref: reuse if < 5 days old
+                    (_dt.date.today() - cd).days < 5):
+                continue
         ch = curl(f'https://query2.finance.yahoo.com/v8/finance/chart/{sym}?range=3y&interval=1d&events=div,splits')
         try:
             cj = json.loads(ch); assert cj['chart']['result']
@@ -59,17 +91,6 @@ def main():
         json.dump({'chart': cj, 'qs': qj}, open(f, 'w'))
         if i % 10 == 0: print('done', i, sym, flush=True)
         time.sleep(0.5)
-    idx = {}
-    for sym, name in INDICES.items():
-        ch = curl(f'https://query2.finance.yahoo.com/v8/finance/chart/{sym.replace("^", "%5E")}?range=3y&interval=1d')
-        try:
-            cj = json.loads(ch); assert cj['chart']['result']
-            idx[sym] = {'name': name, 'chart': cj}
-            print('index ok', sym)
-        except Exception:
-            print('index FAIL', sym)
-        time.sleep(0.4)
-    json.dump(idx, open(os.path.join(OUT, '_indices.json'), 'w'))
     print('fails:', fails)
 
 if __name__ == '__main__':
