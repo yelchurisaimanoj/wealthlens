@@ -98,8 +98,9 @@ json.dump(market,open(f'{SITE}/market.json','w'))
 # stocks
 stocks=[]
 for f in os.listdir(f'{P}/stocks_raw'):
-    if f.startswith('_'): continue
-    raw=json.load(open(f'{P}/stocks_raw/{f}'))
+    if f.startswith('_') or not f.endswith('.json'): continue
+    try: raw=json.load(open(f'{P}/stocks_raw/{f}'))
+    except Exception: continue
     sym=f[:-5]
     try: cl,meta=closes(raw)
     except Exception: continue
