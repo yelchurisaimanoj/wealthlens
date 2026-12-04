@@ -29,10 +29,10 @@ STOCK_KW = {
   'RELIANCE': ['reliance industries', 'reliance'], 'TCS': ['tcs', 'tata consultancy'],
   'HDFCBANK': ['hdfc bank'], 'ICICIBANK': ['icici bank'], 'INFY': ['infosys'],
   'SBIN': ['sbi', 'state bank'], 'BHARTIARTL': ['bharti airtel', 'airtel'],
-  'ITC': ['itc'], 'LT': ['larsen', 'l&t'], 'TATAMOTORS': ['tata motors'],
+  'ITC': ['itc'], 'LT': ['larsen', 'l&t'], 'TMPV': ['tata motors'],
   'MARUTI': ['maruti'], 'SUNPHARMA': ['sun pharma'], 'TITAN': ['titan'],
   'ADANIENT': ['adani enterprises', 'adani'], 'TATASTEEL': ['tata steel'],
-  'JSWSTEEL': ['jsw steel'], 'ZOMATO': ['zomato', 'eternal'], 'DMART': ['dmart', 'avenue supermarts'],
+  'JSWSTEEL': ['jsw steel'], 'ETERNAL': ['zomato', 'eternal'], 'DMART': ['dmart', 'avenue supermarts'],
   'HAL': ['hal', 'hindustan aeronautics'],
 }
 

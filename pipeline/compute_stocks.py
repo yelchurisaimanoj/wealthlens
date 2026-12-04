@@ -9,15 +9,15 @@ SITE = P + '/../data'
 RF = 0.065
 
 SECTOR_MAP = {
- 'RELIANCE':'Energy','ONGC':'Energy','BPCL':'Energy','IOC':'Energy','GAIL':'Energy','HINDPETRO':'Energy','ADANIGREEN':'Energy','TATAPOWER':'Energy','TORRENTPOWER':'Energy','COALINDIA':'Energy','ADANIENT':'Infra','ADANIPORTS':'Infra',
- 'TCS':'IT','INFY':'IT','HCLTECH':'IT','WIPRO':'IT','TECHM':'IT','LTIM':'IT',
+ 'RELIANCE':'Energy','ONGC':'Energy','BPCL':'Energy','IOC':'Energy','GAIL':'Energy','HINDPETRO':'Energy','ADANIGREEN':'Energy','TATAPOWER':'Energy','TORNTPOWER':'Energy','COALINDIA':'Energy','ADANIENT':'Infra','ADANIPORTS':'Infra',
+ 'TCS':'IT','INFY':'IT','HCLTECH':'IT','WIPRO':'IT','TECHM':'IT','LTM':'IT',
  'HDFCBANK':'Banking','ICICIBANK':'Banking','SBIN':'Banking','KOTAKBANK':'Banking','AXISBANK':'Banking','INDUSINDBK':'Banking','BANDHANBNK':'Banking','FEDERALBNK':'Banking','IDFCFIRSTB':'Banking','AUBANK':'Banking',
  'BAJFINANCE':'Financials','BAJAJFINSV':'Financials','SHRIRAMFIN':'Financials','CHOLAFIN':'Financials','PFC':'Financials','RECLTD':'Financials','SBICARD':'Financials','MUTHOOTFIN':'Financials','HDFCLIFE':'Financials','SBILIFE':'Financials','ICICIPRULI':'Financials','ICICIGI':'Financials','HDFCAMC':'Financials','NAUKRI':'IT',
- 'MARUTI':'Auto','TATAMOTORS':'Auto','M&M':'Auto','BAJAJ-AUTO':'Auto','EICHERMOT':'Auto','HEROMOTOCO':'Auto',
+ 'MARUTI':'Auto','TMPV':'Auto','M&M':'Auto','BAJAJ-AUTO':'Auto','EICHERMOT':'Auto','HEROMOTOCO':'Auto',
  'SUNPHARMA':'Pharma','CIPLA':'Pharma','DRREDDY':'Pharma','DIVISLAB':'Pharma','ZYDUSLIFE':'Pharma','LUPIN':'Pharma','AUROPHARMA':'Pharma','ALKEM':'Pharma','APOLLOHOSP':'Pharma',
  'HINDUNILVR':'FMCG','ITC':'FMCG','NESTLEIND':'FMCG','BRITANNIA':'FMCG','TATACONSUM':'FMCG','GODREJCP':'FMCG','MARICO':'FMCG','DABUR':'FMCG','COLPAL':'FMCG','VOLTAS':'FMCG','HAVELLS':'FMCG',
  'TATASTEEL':'Metal','JSWSTEEL':'Metal','HINDZINC':'Metal','VEDL':'Metal',
- 'ASIANPAINT':'Consumer','PIDILITIND':'Consumer','BERGEPAINT':'Consumer','DMART':'Consumer','TITAN':'Consumer','TRENT':'Consumer','ZOMATO':'Consumer','INDIGO':'Consumer','IRCTC':'Consumer',
+ 'ASIANPAINT':'Consumer','PIDILITIND':'Consumer','BERGEPAINT':'Consumer','DMART':'Consumer','TITAN':'Consumer','TRENT':'Consumer','ETERNAL':'Consumer','INDIGO':'Consumer','IRCTC':'Consumer',
  'ULTRACEMCO':'Infra','AMBUJACEM':'Infra','ACC':'Infra','SHREECEM':'Infra','GRASIM':'Infra','LT':'Infra','SIEMENS':'Infra','ABB':'Infra','BOSCHLTD':'Infra','CUMMINSIND':'Infra','POLYCAB':'Infra','DLF':'Realty','CONCOR':'Infra','UPL':'Pharma',
 }
 

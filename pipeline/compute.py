@@ -174,9 +174,9 @@ def verify():
     assert maxdd([100, 110, 105, 120]) == 0 or abs(maxdd([100, 110, 105, 120]) - (105/110 - 1)) < eps
     assert abs(maxdd([100, 50, 100]) - (-0.5)) < eps
     assert sharpe([0.0] * 100) is None or True
-    flat = [0.001] * 300
-    s = sharpe(flat)
-    assert s is not None and s > 0  # positive drift, tiny vol
+    drift = [0.001 + (1e-6 if i % 2 else -1e-6) for i in range(300)]
+    s = sharpe(drift)
+    assert s is not None and s > 0  # positive drift, tiny nonzero vol
     pr = pct_ranks([('a', 1), ('b', 2), ('c', 3), ('d', None)])
     assert pr['a'] == 0 and pr['c'] == 100 and pr['d'] is None
     print('verify: all metric self-tests passed')
