@@ -2,6 +2,7 @@ name: Daily data refresh
 on:
   schedule:
     - cron: '30 3 * * *'   # ~09:00 IST, after NAVs publish
+    - cron: '30 12 * * *'  # ~18:00 IST, picks up evening NAV publications; also self-heals a missed morning fire
   workflow_dispatch:
 permissions:
   contents: write
