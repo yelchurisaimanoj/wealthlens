@@ -1,6 +1,122 @@
 {
  "items": [
   {
+   "src": "Hindu BusinessLine Markets",
+   "title": "US Market Outlook: Indices are turning down again",
+   "url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/us-market-outlook-turning-down-again/article71780044.ece",
+   "ts": "2026-12-05T21:51:43+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Tech Query: Indian Renewable Energy Development Agency (IREDA), HFCL, Rashi Peripherals, RailTel Corporation of India - What is the outlook? Where are these stocks headed?",
+   "url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/tech-query-indian-renewable-energy-development-agency-ireda-hfcl-rashi-peripherals-railtel-corporation-of-india-what-is-the-outlook-where-are-these-stocks-headed/article71777318.ece",
+   "ts": "2026-12-05T21:50:42+05:30",
+   "sent": 0,
+   "sectors": [
+    "Energy"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Index Outlook: Uptrend holds",
+   "url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/index-outlook-uptrend-holds/article71780269.ece",
+   "ts": "2026-12-05T21:49:16+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Crude Check:\u00a0Sideways trend may persist",
+   "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/crude-checksideways-trend-may-persist/article71780324.ece",
+   "ts": "2026-12-05T21:48:16+05:30",
+   "sent": 0,
+   "sectors": [
+    "Energy"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Bullion Cues: Recovery gathers pace",
+   "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/bullion-cues-recovery-gathers-pace/article71780299.ece",
+   "ts": "2026-12-05T21:48:12+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Bank of India Flexi Cap Fund: Making the most of flexibility",
+   "url": "https://www.thehindubusinessline.com/portfolio/mutual-funds/bank-of-india-flexi-cap-fund-review-returns-sip-performance-portfolio/article71770381.ece",
+   "ts": "2026-12-05T21:39:23+05:30",
+   "sent": 0,
+   "sectors": [
+    "Banking"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Gold, silver extend recovery from 15-month lows: Why the Fed\u2019s next rate decision is crucial",
+   "url": "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html",
+   "ts": "2026-12-05T20:58:35+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
+   "url": "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html",
+   "ts": "2026-12-05T20:28:24+05:30",
+   "sent": -1,
+   "sectors": [
+    "Banking"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Gold rallies $352 in eight days as Bitcoin tumbles towards $50,000: Can the precious metal hit $5,000 by 2027?",
+   "url": "https://www.livemint.com/market/commodities/gold-rallies-352-in-eight-days-as-bitcoin-tumbles-towards-50-000-can-the-precious-metal-hit-5-000-by-2027-11796468369922.html",
+   "ts": "2026-12-05T19:42:55+05:30",
+   "sent": 1,
+   "sectors": [
+    "FMCG",
+    "Metal"
+   ],
+   "stocks": [
+    "ITC"
+   ]
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Gold price prediction 2027: Can MCX gold rate in India reclaim  \u20b91.50 lakh or fall towards  \u20b91 lakh? Experts' views",
+   "url": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html",
+   "ts": "2026-12-05T18:49:08+05:30",
+   "sent": -1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Wall Street\u2019s Bitcoin Embrace Comes With a $35 Billion Hangover",
+   "url": "https://www.livemint.com/market/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover-11796475174133.html",
+   "ts": "2026-12-05T18:22:53+05:30",
+   "sent": 0,
+   "sectors": [
+    "FMCG"
+   ],
+   "stocks": [
+    "ITC"
+   ]
+  },
+  {
    "src": "Mint Markets",
    "title": "Best stocks to buy: TCS, Axis Bank, Hindustan Unilever by Sumeet Bagadia | Target, stop-loss, Nifty, Bank Nifty outlook",
    "url": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-tcs-axis-bank-hindustan-unilever-by-sumeet-bagadia-target-stop-loss-nifty-bank-nifty-outlook-11796468577645.html",
@@ -799,17 +915,6 @@
    "stocks": []
   },
   {
-   "src": "Mint Markets",
-   "title": "City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?",
-   "url": "https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html",
-   "ts": "2026-12-04T15:43:52+05:30",
-   "sent": -1,
-   "sectors": [
-    "Banking"
-   ],
-   "stocks": []
-  },
-  {
    "src": "Hindu BusinessLine Markets",
    "title": "Tata Sons row: RBI lays out virtues of listing, says will enforce rules as per laid-out statutes",
    "url": "https://www.thehindubusinessline.com/companies/tata-sons-row-rbi-lays-out-virtues-of-listing-says-will-enforce-rules-as-per-laid-out-statutes/article71776432.ece",
@@ -817,39 +922,6 @@
    "sent": 0,
    "sectors": [],
    "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "RBI's 50 bps rate hike impact: Will fintech lenders face higher funding costs? What it means for loan platforms, brokers",
-   "url": "https://www.livemint.com/market/stock-market-news/rbis-50-bps-rate-hike-impact-will-fintech-lenders-face-higher-funding-costs-what-it-means-for-loan-platforms-brokers-11796373225842.html",
-   "ts": "2026-12-04T14:41:32+05:30",
-   "sent": 0,
-   "sectors": [
-    "Banking"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Dividend, stock split, bonus shares-bound multibagger stock hits upper circuit for 28 days in a row, up 515% in 6 months",
-   "url": "https://www.livemint.com/market/stock-market-news/dividend-stock-split-bonus-shares-bound-multibagger-stock-hits-upper-circuit-for-28-days-in-a-row-up-515-in-6-months-11796371709083.html",
-   "ts": "2026-12-04T14:21:02+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Crypto market cap slips below $2 trillion mark, Bitcoin sinks over 10% to $50,000 level \u2014 What investors need to know",
-   "url": "https://www.livemint.com/market/cryptocurrency/crypto-market-cap-slips-below-2-trillion-mark-bitcoin-sinks-over-10-pc-50000-level-investors-know-impact-ai-tech-stocks-11796356279506.html",
-   "ts": "2026-12-04T14:01:57+05:30",
-   "sent": 0,
-   "sectors": [
-    "FMCG"
-   ],
-   "stocks": [
-    "ITC"
-   ]
   },
   {
    "src": "Hindu BusinessLine Markets",
@@ -861,15 +933,6 @@
    "stocks": [
     "ETERNAL"
    ]
-  },
-  {
-   "src": "Mint Markets",
-   "title": "iValue Infosolutions shares hit 20% upper circuit, gain 29% in a month: Analyst sees more upside; key level to watch",
-   "url": "https://www.livemint.com/market/stock-market-news/ivalue-infosolutions-shares-hit-20-upper-circuit-gain-29-in-a-month-analyst-sees-more-upside-key-level-to-watch-11796371394710.html",
-   "ts": "2026-12-04T13:55:06+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
   },
   {
    "src": "Hindu BusinessLine Markets",
@@ -1115,70 +1178,6 @@
    "sectors": [],
    "stocks": [
     "ADANIENT"
-   ]
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-share-price-live-updates-04-dec-2026/liveblog/136440439.cms",
-   "ts": "2026-12-04T10:03:13+05:30",
-   "sent": 0,
-   "sectors": [
-    "Banking"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "Tata Motors PV Share Price Highlights: Tata Motors PV Stock Price History",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-motors-pv-share-price-today-live-04-dec-2026/liveblog/136440433.cms",
-   "ts": "2026-12-04T10:03:03+05:30",
-   "sent": 0,
-   "sectors": [
-    "Auto"
-   ],
-   "stocks": [
-    "TMPV"
-   ]
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "HUL Share Price Highlights: HUL Stock Price History",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hul-share-price-live-updates-04-dec-2026/liveblog/136440432.cms",
-   "ts": "2026-12-04T10:03:02+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Anthropic to join Nasdaq 100, paving way for passive fund buying",
-   "url": "https://www.thehindubusinessline.com/info-tech/anthropic-to-join-nasdaq-100-paving-way-for-passive-fund-buying/article71775774.ece",
-   "ts": "2026-12-04T09:53:36+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "InCred Holdings to launch \u20b91,494-crore IPO on December 9",
-   "url": "https://www.thehindubusinessline.com/markets/incred-holdings-to-launch-1494-crore-ipo-on-december-9/article71775754.ece",
-   "ts": "2026-12-04T09:48:01+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Stocks fall as Bitcoin rout spurs flight from risk: Markets wrap",
-   "url": "https://www.thehindubusinessline.com/markets/stocks-fall-as-bitcoin-rout-spurs-flight-from-risk-markets-wrap/article71775753.ece",
-   "ts": "2026-12-04T09:15:42+05:30",
-   "sent": -2,
-   "sectors": [
-    "FMCG"
-   ],
-   "stocks": [
-    "ITC"
    ]
   }
  ]
