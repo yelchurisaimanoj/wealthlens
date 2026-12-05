@@ -14,7 +14,17 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - name: Fetch fund universe list
-        run: curl -sS --max-time 60 'https://api.mfapi.in/mf' -o pipeline/mf-all.json
+        run: |
+          curl -sS --max-time 60 'https://api.mfapi.in/mf' -o pipeline/mf-all.json.new || true
+          NEW=$(python3 -c "import json;print(len(json.load(open('pipeline/mf-all.json.new'))))" 2>/dev/null || echo 0)
+          OLD=$(python3 -c "import json;print(len(json.load(open('pipeline/mf-all.json'))))" 2>/dev/null || echo 0)
+          echo "scheme list: fetched $NEW, committed $OLD"
+          if [ "$NEW" -ge 30000 ] && [ "$NEW" -ge "$OLD" ]; then
+            mv pipeline/mf-all.json.new pipeline/mf-all.json
+          else
+            echo "list endpoint looks degraded; keeping committed list"
+            rm -f pipeline/mf-all.json.new
+          fi
       - name: Run pipeline
         run: |
           python3 pipeline/select_funds.py
