@@ -2,6 +2,82 @@
  "items": [
   {
    "src": "Mint Markets",
+   "title": "US markets week ahead: Federal Reserve rate decision, November inflation data, Broadcom results to drive Wall Street",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-federal-reserve-rate-decision-november-inflation-data-broadcom-results-to-drive-wall-street-11796582618269.html",
+   "ts": "2026-12-07T00:28:03+05:30",
+   "sent": -1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Stock market changes from December 7: Closing auction timings, derivatives trading and F&amp;O settlement explained",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-market-changes-from-december-7-closing-auction-timings-derivatives-trading-and-f-o-settlement-explained-11796571856762.html",
+   "ts": "2026-12-06T21:50:19+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Indian refiners likely to continue to procure crude from W Asia, South America in December",
+   "url": "https://www.thehindubusinessline.com/markets/commodities/indian-refiners-likely-to-continue-to-procure-crude-from-w-asia-s-america-in-december/article71784172.ece",
+   "ts": "2026-12-06T20:27:10+05:30",
+   "sent": 0,
+   "sectors": [
+    "Energy"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+   "url": "https://www.livemint.com/market/emergingmarket-investors-are-getting-less-afraid-of-the-dollar-11796568344259.html",
+   "ts": "2026-12-06T20:15:43+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "SEBI eases voting norms as private InvITs look to tap public markets",
+   "url": "https://www.thehindubusinessline.com/markets/sebi-eases-voting-norms-as-private-invits-look-to-tap-public-markets/article71783513.ece",
+   "ts": "2026-12-06T19:01:23+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Mutual Funds raise banking bets as credit growth, asset quality improve",
+   "url": "https://www.thehindubusinessline.com/markets/mutual-funds-raise-banking-bets-as-credit-growth-asset-quality-improve/article71783409.ece",
+   "ts": "2026-12-06T18:52:27+05:30",
+   "sent": 1,
+   "sectors": [
+    "Banking"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Muthoot FinCorp to raise up to \u20b9700 crore through NCD Tranche II",
+   "url": "https://www.thehindubusinessline.com/markets/muthoot-fincorp-to-raise-up-to-700-crore-through-ncd-tranche-ii/article71783662.ece",
+   "ts": "2026-12-06T18:45:12+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Top stocks to buy: Kkunal Parar of Choice Broking recommends three shares for next week | Target, stop loss",
+   "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-buy-kkunal-parar-of-choice-broking-recommends-three-shares-for-next-week-target-stop-loss-11796557969947.html",
+   "ts": "2026-12-06T17:52:54+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
    "title": "Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here",
    "url": "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html",
    "ts": "2026-12-06T17:09:46+05:30",
@@ -647,15 +723,6 @@
    "stocks": []
   },
   {
-   "src": "Mint Markets",
-   "title": "Razorpay heads to IPO with a profitable core and costly new bets to fund",
-   "url": "https://www.livemint.com/market/ipo/razorpay-heads-to-ipo-with-a-profitable-core-and-costly-new-bets-to-fund-11796378553896.html",
-   "ts": "2026-12-05T06:00:38+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
    "src": "Economic Times Markets",
    "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
    "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-rout-unlikely-to-fuel-unwind-of-stablecoin-treasury-holdings/articleshow/136465364.cms",
@@ -680,39 +747,6 @@
    "ts": "2026-12-05T01:53:42+05:30",
    "sent": 2,
    "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Bitcoin\u2019s Rout Rattles Crypto\u2019s Pioneers and Wall Street Buyers",
-   "url": "https://www.livemint.com/market/bitcoins-rout-rattles-crypto-s-pioneers-and-wall-street-buyers-11796415795592.html",
-   "ts": "2026-12-05T01:53:15+05:30",
-   "sent": 0,
-   "sectors": [
-    "FMCG"
-   ],
-   "stocks": [
-    "ITC"
-   ]
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Dollar drops after jobs report but set for weekly gain",
-   "url": "https://www.livemint.com/market/dollar-drops-after-jobs-report-but-set-for-weekly-gain-11796413888411.html",
-   "ts": "2026-12-05T01:21:27+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Oil falls after US employment declines, crude inventories build",
-   "url": "https://www.livemint.com/market/oil-falls-after-us-employment-declines-crude-inventories-build-11796412789256.html",
-   "ts": "2026-12-05T01:03:08+05:30",
-   "sent": -2,
-   "sectors": [
-    "Energy"
-   ],
    "stocks": []
   },
   {
@@ -1134,46 +1168,6 @@
    "ts": "2026-12-04T11:10:39+05:30",
    "sent": -1,
    "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "IT gains fail to offset Bank losses as markets await RBI rate decision",
-   "url": "https://www.thehindubusinessline.com/markets/it-gains-fail-to-offset-bank-losses-as-markets-await-rbi-rate-decision/article71775772.ece",
-   "ts": "2026-12-04T11:05:34+05:30",
-   "sent": 0,
-   "sectors": [
-    "Banking"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "Anthropic's post-IPO comeback: 7 things to know about the stock rally",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms",
-   "ts": "2026-12-04T10:57:34+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "FIIs pare stakes in 19 midcap stocks for 4 straight quarters, shares crash up to 52% in a year",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-pare-stakes-in-19-midcap-stocks-for-4-straight-quarters-shares-crash-up-to-52-in-a-year/slideshow/136441655.cms",
-   "ts": "2026-12-04T10:47:16+05:30",
-   "sent": -1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Crude oil price today: Brent futures fall as US production increases",
-   "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-us-production-increases/article71775808.ece",
-   "ts": "2026-12-04T10:11:32+05:30",
-   "sent": -1,
-   "sectors": [
-    "Energy"
-   ],
    "stocks": []
   }
  ]
