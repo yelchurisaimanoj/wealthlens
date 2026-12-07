@@ -34,13 +34,16 @@ fetch_one() {
     fi
   fi
   for try in 1 2 3; do
-    curl -sS --max-time 55 "https://api.mfapi.in/mf/$code" -o "$f" 2>/dev/null
-    if [ -s "$f" ] && head -c 30 "$f" | grep -q '"meta"'; then
+    curl -sS --max-time 55 "https://api.mfapi.in/mf/$code" -o "$f.tmp" 2>/dev/null
+    if [ -s "$f.tmp" ] && head -c 30 "$f.tmp" | grep -q '"meta"'; then
+      mv "$f.tmp" "$f"
       if [ -n "$ld" ] && [ -n "$ln" ]; then merge_latest "$f" "$ld" "$ln" >/dev/null; fi
       echo "ok $code"; return 0
     fi
-    rm -f "$f"; sleep 2
+    rm -f "$f.tmp"; sleep 2
   done
+  # keep any existing cache: slightly stale beats absent (compute drops only >10d stale)
+  if [ -s "$f" ]; then echo "ok(cache-kept) $code"; return 0; fi
   echo "FAIL $code"; return 1
 }
 export -f fetch_one norm merge_latest; export OUT
