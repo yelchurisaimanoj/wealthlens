@@ -1,6 +1,156 @@
 {
  "items": [
   {
+   "src": "Mint Markets",
+   "title": "Insider Trader Pleads Guilty After \u20ac20 Million Haul on GE Deal",
+   "url": "https://www.livemint.com/market/insider-trader-pleads-guilty-after-20-million-haul-on-ge-deal-11796771627443.html",
+   "ts": "2026-12-09T04:43:46+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "SEC Pauses NYSE Bid to Kick Off Tiny Firms After Legal Fight",
+   "url": "https://www.livemint.com/market/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight-11796767267563.html",
+   "ts": "2026-12-09T03:31:07+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Australia Private Credit Flows Sink 65% as Sector Loses Luster",
+   "url": "https://www.livemint.com/market/australia-private-credit-flows-sink-65-as-sector-loses-luster-11796763145421.html",
+   "ts": "2026-12-09T02:22:25+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids",
+   "url": "https://www.livemint.com/market/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids-11796758938413.html",
+   "ts": "2026-12-09T01:12:17+05:30",
+   "sent": -1,
+   "sectors": [
+    "FMCG"
+   ],
+   "stocks": [
+    "ITC"
+   ]
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Gold edges down as traders brace for Feds final rate decision of the year",
+   "url": "https://www.livemint.com/market/gold-edges-down-as-traders-brace-for-feds-final-rate-decision-of-the-year-11796757274082.html",
+   "ts": "2026-12-09T00:44:33+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "SEC Crackdown on Foreign Stock Manipulation Cites More Brokers",
+   "url": "https://www.livemint.com/market/sec-crackdown-on-foreign-stock-manipulation-cites-more-brokers-11796756774489.html",
+   "ts": "2026-12-09T00:36:14+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Wall Street Sees Record Muni Sales Above $600 Billion in 2027",
+   "url": "https://www.livemint.com/market/wall-street-sees-record-muni-sales-above-600-billion-in-2027-11796755042762.html",
+   "ts": "2026-12-09T00:07:22+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Manchester United shares surge 22% as Saudi investors reportedly eye takeover; how much could club fetch?",
+   "url": "https://www.livemint.com/market/stock-market-news/manchester-united-shares-surge-22-as-saudi-investors-reportedly-eye-takeover-how-much-could-club-fetch-11796752469429.html",
+   "ts": "2026-12-08T23:44:21+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Tesla stock extends losing streak, falls another 4.3% after SpaceX deal collapse; why are investors turning cautious?",
+   "url": "https://www.livemint.com/market/stock-market-news/tesla-stock-extends-losing-streak-falls-another-4-3-after-spacex-deal-collapse-why-are-investors-turning-cautious-11796750193024.html",
+   "ts": "2026-12-08T22:55:22+05:30",
+   "sent": -1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "GQG is said to sell Adani Power shares worth $1.35 billion",
+   "url": "https://www.thehindubusinessline.com/markets/gqg-is-said-to-sell-adani-power-shares-worth-135-billion/article71791881.ece",
+   "ts": "2026-12-08T21:41:36+05:30",
+   "sent": -1,
+   "sectors": [
+    "Energy"
+   ],
+   "stocks": [
+    "ADANIENT"
+   ]
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "Venture Catalysts launches Rs 300-cr listed equities investment fund",
+   "url": "https://economictimes.indiatimes.com/markets/aif-pms/venture-catalysts-launches-rs-300-cr-listed-equities-investment-fund/articleshow/136567141.cms",
+   "ts": "2026-12-08T21:29:25+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Infosys ADRs jump over 4% after AI-led technology deal with TITAN: What does the partnership mean for the IT major?",
+   "url": "https://www.livemint.com/market/stock-market-news/infosys-adrs-jump-over-4-after-ai-led-technology-deal-with-titan-what-does-the-partnership-mean-for-the-it-major-11796739778758.html",
+   "ts": "2026-12-08T21:00:09+05:30",
+   "sent": 1,
+   "sectors": [
+    "IT"
+   ],
+   "stocks": [
+    "INFY",
+    "TITAN"
+   ]
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "Market Trading Guide: Voltas, Gabriel India among 5 stocks to buy on Wednesday for good returns",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-voltas-gabriel-india-among-5-stocks-to-buy-on-wednesday-for-good-returns/slideshow/136566622.cms",
+   "ts": "2026-12-08T20:50:14+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "SCCL, Jindal Power secure blocks in 16th round of commercial coal mine auctions",
+   "url": "https://www.thehindubusinessline.com/markets/commodities/sccl-jindal-power-secure-blocks-in-16th-round-of-commercial-coal-mine-auctions/article71792224.ece",
+   "ts": "2026-12-08T20:49:36+05:30",
+   "sent": 0,
+   "sectors": [
+    "Energy"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Gold price forecast: Can MCX gold reclaim  \u20b91.50 lakh or fall towards  \u20b91 lakh after US Fed meeting? Experts' views",
+   "url": "https://www.livemint.com/market/commodities/gold-price-forecast-can-mcx-gold-reclaim-1-50-lakh-or-fall-towards-1-lakh-after-us-fed-meeting-experts-views-11796738864467.html",
+   "ts": "2026-12-08T20:21:20+05:30",
+   "sent": -1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
    "src": "Hindu BusinessLine Markets",
    "title": "\u2018Broad-based private capex revival to support economy, markets next year\u2019",
    "url": "https://www.thehindubusinessline.com/markets/broad-based-private-capex-revival-to-support-economy-markets-next-year/article71791546.ece",
@@ -506,31 +656,11 @@
    ]
   },
   {
-   "src": "Mint Markets",
-   "title": "Adani Ports looks to acquisitions as growth pace moderates",
-   "url": "https://www.livemint.com/market/mark-to-market/adani-ports-acquisitions-evos-deal-karanja-terminal-cargo-growth-11796711547767.html",
-   "ts": "2026-12-08T13:02:36+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": [
-    "ADANIENT"
-   ]
-  },
-  {
    "src": "Hindu BusinessLine Markets",
    "title": "Stocks drift higher; Nifty above 26,000 as Fed decision awaited",
    "url": "https://www.thehindubusinessline.com/markets/stocks-drift-higher-nifty-above-26000-as-fed-decision-awaited/article71790452.ece",
    "ts": "2026-12-08T12:57:16+05:30",
    "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Veritas Finance IPO: Can loan growth deliver stronger returns?",
-   "url": "https://www.livemint.com/market/ipo/veritas-finance-ipo-price-band-valuation-financial-performance-risks-11796707344713.html",
-   "ts": "2026-12-08T12:51:26+05:30",
-   "sent": 1,
    "sectors": [],
    "stocks": []
   },
@@ -541,35 +671,6 @@
    "ts": "2026-12-08T12:50:26+05:30",
    "sent": 0,
    "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Worried about scams on WhatsApp? Here's how SEBI's new warning feature for potential fraud works | Steps to activate",
-   "url": "https://www.livemint.com/market/stock-market-news/worried-about-scams-on-whatsapp-heres-how-sebis-new-warning-feature-for-potential-fraud-works-steps-to-activate-11796712533541.html",
-   "ts": "2026-12-08T12:50:19+05:30",
-   "sent": -2,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Small-cap IT stock hits 20% upper circuit following Sensex, Nifty rally | Is it time to book profits? Experts' views",
-   "url": "https://www.livemint.com/market/stock-market-news/smallcap-it-stock-aurionpro-solutions-hits-20-upper-circuit-following-sensex-nifty-rally-time-to-book-profits-11796712633281.html",
-   "ts": "2026-12-08T12:48:48+05:30",
-   "sent": 2,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "IDFC First Bank shares oscillate around preferential issue price; what's next for banking stock? Experts' views, target",
-   "url": "https://www.livemint.com/market/stock-market-news/idfc-first-bank-shares-oscillate-around-preferential-issue-price-whats-next-for-banking-stock-experts-views-target-11796710594274.html",
-   "ts": "2026-12-08T12:42:22+05:30",
-   "sent": 0,
-   "sectors": [
-    "Banking"
-   ],
    "stocks": []
   },
   {
@@ -607,29 +708,11 @@
    "stocks": []
   },
   {
-   "src": "Mint Markets",
-   "title": "PC Jeweller share price rises 77% in 6 months: What's driving the rally? Should you buy, sell or hold - What experts say",
-   "url": "https://www.livemint.com/market/stock-market-news/pc-jeweller-share-price-rises-77-in-6-months-whats-driving-the-rally-should-you-buy-sell-or-hold-what-experts-say-11796710269737.html",
-   "ts": "2026-12-08T12:18:31+05:30",
-   "sent": 2,
-   "sectors": [],
-   "stocks": []
-  },
-  {
    "src": "Hindu BusinessLine Markets",
    "title": "SEBI partners with WhatsApp on scam alerts",
    "url": "https://www.thehindubusinessline.com/markets/sebi-partners-with-whatsapp-on-scam-alerts/article71790263.ece",
    "ts": "2026-12-08T12:13:55+05:30",
    "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Why Apcotex Industries shares jumped 15% in a week? What's driving the stock rally and should you buy? What experts say",
-   "url": "https://www.livemint.com/market/stock-market-news/why-apcotex-industries-shares-jumped-15-in-a-week-whats-driving-the-stock-rally-and-should-you-buy-what-experts-say-11796708141841.html",
-   "ts": "2026-12-08T11:39:29+05:30",
-   "sent": 2,
    "sectors": [],
    "stocks": []
   },
@@ -665,15 +748,6 @@
    ]
   },
   {
-   "src": "Mint Markets",
-   "title": "Ananya Birla-led Svatantra Microfin likely to launch IPO, scales back issue size from  \u20b93,000 crore to  \u20b92,115 cr",
-   "url": "https://www.livemint.com/market/ipo/ananya-birla-led-svatantra-microfin-likely-to-launch-ipo-scales-back-issue-size-from-rs-3-000-crore-to-rs-2-115-cr-11796708720315.html",
-   "ts": "2026-12-08T11:30:33+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
    "src": "Hindu BusinessLine Markets",
    "title": "Godrej Properties books \u20b92,300 crore on launch day of Bandra Bay project",
    "url": "https://www.thehindubusinessline.com/news/real-estate/godrej-properties-sells-homes-worth-2300-crore-on-launch-day-of-bandra-bay-project-in-mumbai/article71790045.ece",
@@ -685,46 +759,11 @@
    "stocks": []
   },
   {
-   "src": "Mint Markets",
-   "title": "Reliance Industries shares: Why Goldman Sachs sees 33% upside despite 15% YTD crash; Mukesh Ambani-led RIL stock target",
-   "url": "https://www.livemint.com/market/stock-market-news/reliance-industries-shares-why-goldman-sachs-sees-33-upside-despite-15-ytd-crash-mukesh-ambani-led-ril-stock-target-11796707162219.html",
-   "ts": "2026-12-08T11:07:06+05:30",
-   "sent": -1,
-   "sectors": [
-    "Energy"
-   ],
-   "stocks": [
-    "RELIANCE"
-   ]
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Why Adani Power shares fell 9% in intraday today; buy or avoid? Stock up 33% in 1 year; know reason behind jump &amp; slump",
-   "url": "https://www.livemint.com/market/stock-market-news/why-adani-power-shares-fell-9-in-intraday-today-buy-or-avoid-stock-up-33-in-1-year-know-reason-behind-jump-sl-11796707290408.html",
-   "ts": "2026-12-08T11:04:55+05:30",
-   "sent": 0,
-   "sectors": [
-    "Energy"
-   ],
-   "stocks": [
-    "ADANIENT"
-   ]
-  },
-  {
    "src": "Hindu BusinessLine Markets",
    "title": "India\u2019s wheat planting trails 10% even as rabi sowing deficit narrows to 7%",
    "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-wheat-planting-trails-10-even-as-rabi-sowing-deficit-narrows-to-7/article71787750.ece",
    "ts": "2026-12-08T10:56:29+05:30",
    "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Shukra MedTech shares rise 218% in 6 months; what's driving this multibagger stock? Should you buy more or book profits?",
-   "url": "https://www.livemint.com/market/shukra-medtech-shares-rise-218-in-6-months-whats-driving-this-multibagger-stock-should-you-buy-more-or-book-profits-11796705567838.html",
-   "ts": "2026-12-08T10:55:34+05:30",
-   "sent": 3,
    "sectors": [],
    "stocks": []
   },
@@ -835,10 +874,10 @@
   },
   {
    "src": "Economic Times Markets",
-   "title": "US stock futures edge higher after AI selloff; Nvidia gains: US Stock Market Live Updates",
+   "title": "US stocks end higher as big technology companies shake off a two-day sell-off: Stock Market Live Updates",
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-tesla-nvidia-ai-stocks-earnings-treasury-yield-news-8th-december-2026/liveblog/136546832.cms",
    "ts": "2026-12-08T08:51:15+05:30",
-   "sent": 0,
+   "sent": -1,
    "sectors": [],
    "stocks": []
   },
@@ -1136,47 +1175,6 @@
    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-track-treasuries-higher-rbi-cash-infusion-bets-rise/articleshow/136529800.cms",
    "ts": "2026-12-07T18:13:24+05:30",
    "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "HealthKois raises $80 million in first close of $250-million healthcare fund",
-   "url": "https://www.thehindubusinessline.com/markets/healthkois-raises-80-million-in-first-close-of-250-million-healthcare-fund/article71786901.ece",
-   "ts": "2026-12-07T17:59:20+05:30",
-   "sent": 0,
-   "sectors": [
-    "Pharma"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "Divis Laboratories among 6 stocks hitting 52-week highs; stock rallies up to 25% in a month",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/divis-laboratories-among-6-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136528522.cms",
-   "ts": "2026-12-07T17:30:48+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Sensex today | Stock Market Highlights: Sensex rises 681 pts to close at 84,478, Nifty 50 jumps to 25,921; Tech Mahindra, HCL Tech top gainers",
-   "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-7-december-2026/article71783458.ece",
-   "ts": "2026-12-07T16:31:26+05:30",
-   "sent": 2,
-   "sectors": [
-    "IT",
-    "Auto"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms",
-   "ts": "2026-12-07T16:25:05+05:30",
-   "sent": 2,
    "sectors": [],
    "stocks": []
   }
