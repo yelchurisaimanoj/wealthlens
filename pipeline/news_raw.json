@@ -2,6 +2,469 @@
  "items": [
   {
    "src": "Mint Markets",
+   "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+   "url": "https://www.livemint.com/market/dollar-heads-for-best-year-since-2022-on-fed-rate-outlook-yuan-gains-11798138609750.html",
+   "ts": "2026-12-25T00:26:49+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
+   "ts": "2026-12-24T23:40:53+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country\u2019s public issue boom?",
+   "url": "https://www.livemint.com/market/ipo-listings-in-2026-india-account-for-25-of-global-market-debut-what-is-fuelling-the-country-s-public-issue-boom-11798132431672.html",
+   "ts": "2026-12-24T23:22:05+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification",
+   "url": "https://www.livemint.com/market/commodities/bis-denies-certifying-ai-gold-testing-device-goldsense-for-purity-checks-maker-issues-clarification-11798129503345.html",
+   "ts": "2026-12-24T22:11:52+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "RBI sells $23.8 billion net in spot forex market in October",
+   "url": "https://www.thehindubusinessline.com/markets/forex/rbi-sells-238-billion-net-in-spot-forex-market-in-october/article71854138.ece",
+   "ts": "2026-12-24T22:05:38+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "South India tea output set for a sharper decline in Q1 2027 amid dry spell",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/south-india-tea-output-set-for-a-sharper-decline-in-q1-2027-amid-dry-spell/article71853372.ece",
+   "ts": "2026-12-24T22:04:26+05:30",
+   "sent": -1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through",
+   "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece",
+   "ts": "2026-12-24T21:57:19+05:30",
+   "sent": 0,
+   "sectors": [
+    "Infra"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-xerox-shares-pop-172-in-6-sessions-whats-behind-this-explosive-rally-in-nasdaq-listed-stock-explained-11798125384343.html",
+   "ts": "2026-12-24T21:08:39+05:30",
+   "sent": 2,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Metal company stocks outperform Nifty on better prospects",
+   "url": "https://www.thehindubusinessline.com/markets/metal-company-stocks-outperform-nifty-on-better-prospects/article71852433.ece",
+   "ts": "2026-12-24T21:04:14+05:30",
+   "sent": 1,
+   "sectors": [
+    "Metal"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "Sebi proposes extending automated trading restrictions to all UPSI events",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
+   "ts": "2026-12-24T20:38:14+05:30",
+   "sent": 0,
+   "sectors": [
+    "Auto"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "ER&D firm Quest Global files papers for \u20b910,766-crore IPO",
+   "url": "https://www.thehindubusinessline.com/markets/erd-firm-quest-global-files-papers-for-10766-crore-ipo/article71853593.ece",
+   "ts": "2026-12-24T20:22:13+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "US stocks rise on trade optimism, megacap gains ahead of Christmas",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms",
+   "ts": "2026-12-24T20:20:57+05:30",
+   "sent": 2,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Mahogany Singapore sells \u20b9186-crore stake in TVS Supply Chain Solutions through bulk deal",
+   "url": "https://www.thehindubusinessline.com/markets/mahogany-singapore-sells-186-crore-stake-in-tvs-supply-chain-solutions-through-bulk-deal/article71853158.ece",
+   "ts": "2026-12-24T20:19:16+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "SEBI proposes wider automated trading curbs to prevent insider trading",
+   "url": "https://www.thehindubusinessline.com/markets/sebi-proposes-wider-automated-trading-curbs-to-prevent-insider-trading/article71853473.ece",
+   "ts": "2026-12-24T20:04:58+05:30",
+   "sent": 0,
+   "sectors": [
+    "Auto"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Baanganga Gold, Vardaan Biotech secure SEBI's nod to launch IPOs",
+   "url": "https://www.thehindubusinessline.com/markets/baanganga-gold-vardaan-biotech-secure-sebis-nod-to-launch-ipos/article71852595.ece",
+   "ts": "2026-12-24T19:56:03+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "SEBI proposes wider trading restrictions ahead of mergers, acquisitions, fundraising",
+   "url": "https://www.thehindubusinessline.com/markets/sebi-proposes-wider-trading-restrictions-ahead-of-mergers-acquisitions-fundraising/article71853024.ece",
+   "ts": "2026-12-24T19:51:30+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What\u2019s behind cautious stance?",
+   "url": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-up-124-in-2026-firm-cuts-fy27-growth-outlook-lowers-margin-guidance-what-s-behind-cautious-stance-11798118419706.html",
+   "ts": "2026-12-24T19:45:50+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "SEBI\u2019s FPI disclosure rollback unlikely to undo past forced exits",
+   "url": "https://www.thehindubusinessline.com/markets/sebis-fpi-disclosure-rollback-unlikely-to-undo-past-forced-exits/article71852767.ece",
+   "ts": "2026-12-24T19:35:55+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "500% return in 5 years: BEL bags  \u20b91034 crore order in less than 2 weeks- Buy Navratna defence PSU stock? Target price",
+   "url": "https://www.livemint.com/market/stock-market-news/500-return-in-5-years-bel-bags-rs-1034-crore-order-in-less-than-2-weeks-buy-navratna-defence-psu-stock-target-price-11798118834522.html",
+   "ts": "2026-12-24T19:35:45+05:30",
+   "sent": 1,
+   "sectors": [
+    "Infra"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Fintech stocks end lower as UPI MDR remains deferred",
+   "url": "https://www.thehindubusinessline.com/markets/stock-markets/fintech-shares-slide-as-upi-mdr-stays-on-hold/article71852225.ece",
+   "ts": "2026-12-24T19:30:48+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Pulse of the Street: Benchmarks extend weekly losses as foreign investors turn sellers",
+   "url": "https://www.livemint.com/market/pulse-of-the-street-benchmarks-extend-weekly-losses-as-foreign-investors-turn-sellers-11798116195176.html",
+   "ts": "2026-12-24T19:20:16+05:30",
+   "sent": -1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "US Stock Market Highlights: US stocks end higher on Christmas Eve as trade optimism lifts Wall Street",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
+   "ts": "2026-12-24T19:10:23+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Broker\u2019s Call: Coromandel International  (Buy)",
+   "url": "https://www.thehindubusinessline.com/markets/brokers-call-coromandel-international-buy/article71852369.ece",
+   "ts": "2026-12-24T19:09:44+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Broker\u2019s Call: Honasa Consumer (Buy)",
+   "url": "https://www.thehindubusinessline.com/markets/brokers-call-honasa-consumer-buy/article71852340.ece",
+   "ts": "2026-12-24T19:06:54+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "GMDC share price today: Shares surge 7.5% on massive volume spike, snap 3-week losing streak. What triggered rally?",
+   "url": "https://www.livemint.com/market/stock-market-news/gmdc-share-price-today-shares-surge-7-5-on-massive-volume-spike-snap-3-week-losing-streak-what-triggered-rally-11798116443717.html",
+   "ts": "2026-12-24T18:55:16+05:30",
+   "sent": 2,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "CDSL hits 20 crore demat accounts milestone; what does it mean for investors and should you buy its stock?",
+   "url": "https://www.livemint.com/market/stock-market-news/cdsl-hits-20-crore-demat-accounts-milestone-what-does-it-mean-for-investors-and-should-you-buy-its-stock-11798116982210.html",
+   "ts": "2026-12-24T18:37:55+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "TVS Motor completes acquisition of 100% equity shares in STPL Trading and Services Pvt Ltd",
+   "url": "https://www.thehindubusinessline.com/markets/tvs-motor-completes-acquisition-of-100-equity-shares-in-stpl-trading-and-services-pvt-ltd/article71852730.ece",
+   "ts": "2026-12-24T18:25:09+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "GQG's Big India U-Turn: From Rs 37,000 Crore Bet to Heavy Selling",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/gqgs-big-india-u-turn-from-rs-37000-crore-bet-to-heavy-selling/videoshow/137016560.cms",
+   "ts": "2026-12-24T18:24:00+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?",
+   "url": "https://www.livemint.com/market/stock-market-news/dividend-kings-coal-india-vs-nmdc-vs-nalco-vs-hindustan-zinc-which-metal-and-mining-stock-paid-highest-dividend-in-202-11798114678267.html",
+   "ts": "2026-12-24T18:18:35+05:30",
+   "sent": 1,
+   "sectors": [
+    "Metal"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
+   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms",
+   "ts": "2026-12-24T18:13:01+05:30",
+   "sent": -1,
+   "sectors": [
+    "Energy"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Gadgets to detect rhenium in gold not reliable; GoldSense not approved by BIS: Govt",
+   "url": "https://www.thehindubusinessline.com/markets/gold/gadgets-to-detect-rhenium-in-gold-not-reliable-goldsense-not-approved-by-bis-govt/article71852393.ece",
+   "ts": "2026-12-24T18:06:38+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "India bonds post first weekly loss in three on oil spike",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
+   "ts": "2026-12-24T17:55:00+05:30",
+   "sent": -1,
+   "sectors": [
+    "Energy"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand",
+   "url": "https://economictimes.indiatimes.com/markets/bonds/indias-sovereign-green-bond-market-tops-10-bln-steady-greenium-underscores-investor-demand/articleshow/137015440.cms",
+   "ts": "2026-12-24T17:52:10+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Beating all odds! Nifty Pharma rallies over 38% in 2026, emerges as top sectoral performer: Will the gains hold in 2027?",
+   "url": "https://www.livemint.com/market/stock-market-news/beating-all-odds-nifty-pharma-rallies-over-38-in-2026-emerges-as-top-sectoral-performer-will-the-gains-hold-in-2027-11798111395886.html",
+   "ts": "2026-12-24T17:50:00+05:30",
+   "sent": 2,
+   "sectors": [
+    "Pharma"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
+   "ts": "2026-12-24T17:38:54+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Stock split: Up to 1000% return in 3 yrs! 2 multibagger stocks to split before 2026 ends - Do you own? Check record date",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-split-up-to-1000-return-in-3-yrs-2-multibagger-stocks-to-split-before-2026-ends-do-you-own-check-record-date-11798109318045.html",
+   "ts": "2026-12-24T17:17:17+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Nifty, Sensex fall 1% as selling hits IT, FMCG before Christmas",
+   "url": "https://www.thehindubusinessline.com/markets/nifty-sensex-fall-1-as-selling-hits-it-fmcg-before-christmas/article71852498.ece",
+   "ts": "2026-12-24T17:12:37+05:30",
+   "sent": -1,
+   "sectors": [
+    "FMCG"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
+   "ts": "2026-12-24T16:52:19+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?",
+   "url": "https://www.livemint.com/market/stock-market-news/gold-financier-stocks-under-pressure-muthoot-finance-manappuram-iifl-fall-up-to-35-in-2026-buy-or-sell-11798108776144.html",
+   "ts": "2026-12-24T16:51:01+05:30",
+   "sent": -1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "UJIN Pharma shares end with 9% listing gains",
+   "url": "https://www.thehindubusinessline.com/markets/ujin-pharma-shares-end-with-9-listing-gains/article71852474.ece",
+   "ts": "2026-12-24T16:46:39+05:30",
+   "sent": 1,
+   "sectors": [
+    "Pharma"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Carlsberg India shares close 18.54% higher; brokerages initiate coverage with buy calls",
+   "url": "https://www.thehindubusinessline.com/markets/carlsberg-india-shares-close-1854-higher-brokerages-initiate-coverage-with-buy-calls/article71852416.ece",
+   "ts": "2026-12-24T16:46:13+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Hotel Polo Towers share price ends 10% below IPO price on debut day",
+   "url": "https://www.thehindubusinessline.com/markets/hotel-polo-towers-share-price-ends-10-below-ipo-price-on-debut-day/article71852484.ece",
+   "ts": "2026-12-24T16:43:46+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "800% rally in 7 years! Why is Motilal Oswal betting on this multibagger stock with 20% upside? Key growth triggers",
+   "url": "https://www.livemint.com/market/stock-market-news/800-rally-in-7-years-why-is-motilal-oswal-betting-on-this-multibagger-stock-with-20-upside-key-growth-triggers-11798108842688.html",
+   "ts": "2026-12-24T16:39:02+05:30",
+   "sent": 2,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Sensex today | Stock Market Highlights: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers",
+   "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-24th-december-2026/article71849509.ece",
+   "ts": "2026-12-24T16:37:00+05:30",
+   "sent": -1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Rupee falls 21 paise to close at 93.00 against US dollar",
+   "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-21-paise-to-close-at-9300-against-us-dollar/article71852453.ece",
+   "ts": "2026-12-24T16:34:44+05:30",
+   "sent": -1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Carlsberg Share Price Highlights: Shares settle with 18.5% listing gains",
+   "url": "https://www.thehindubusinessline.com/markets/carlsberg-share-price-carlsberg-ipo-listing-live-updates-dec-24/article71848268.ece",
+   "ts": "2026-12-24T16:30:49+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Double Dhamaka! Shukra Medtech announces bonus issue and dividend payout; stock rockets 250% in 2026",
+   "url": "https://www.livemint.com/market/stock-market-news/double-dhamaka-shukra-medtech-announces-bonus-issue-and-dividend-payout-stock-rockets-250-in-2026-11798109472803.html",
+   "ts": "2026-12-24T16:28:08+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "APPL Containers stock settles 19% above \u20b9819 IPO price",
+   "url": "https://www.thehindubusinessline.com/markets/stock-markets/appl-containers-stock-settles-19-above-819-ipo-price/article71852441.ece",
+   "ts": "2026-12-24T16:25:13+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "Tube Investments of India among 4 stocks hitting 52-week lows; slipped up to 10% in a month",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/tube-investments-of-india-among-4-stocks-hitting-52-week-lows-slipped-up-to-10-in-a-month/slideshow/137012742.cms",
+   "ts": "2026-12-24T16:21:46+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
    "title": "US-China truce fails to ease trade-war risks for stocks: Chip, rare-earth shares whipsaw; farm, aerospace next?",
    "url": "https://www.livemint.com/market/uschina-truce-fails-to-ease-trade-war-risks-for-stocks-chip-rare-earth-shares-whipsaw-farm-aerospace-next-11798106979882.html",
    "ts": "2026-12-24T16:15:42+05:30",
@@ -30,18 +493,6 @@
    "stocks": []
   },
   {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Sensex today | Stock Market Live: Sensex drops about 800 pts, Nifty slips below 25,300; Tech Mahindra, BEL lead losers",
-   "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-24th-december-2026/article71849509.ece",
-   "ts": "2026-12-24T15:27:09+05:30",
-   "sent": -1,
-   "sectors": [
-    "IT",
-    "Auto"
-   ],
-   "stocks": []
-  },
-  {
    "src": "Mint Markets",
    "title": "Adani Enterprises vs Adani Energy Solutions vs Adani Power vs Adani Green Energy: Best Adani stock to buy from experts",
    "url": "https://www.livemint.com/market/stock-market-news/adani-enterprises-vs-adani-energy-solutions-vs-adani-power-vs-adani-green-energy-best-adani-stock-to-buy-from-experts-11798101903567.html",
@@ -55,41 +506,12 @@
    ]
   },
   {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Fintech shares slide as UPI MDR stays on hold",
-   "url": "https://www.thehindubusinessline.com/markets/stock-markets/fintech-shares-slide-as-upi-mdr-stays-on-hold/article71852225.ece",
-   "ts": "2026-12-24T15:13:55+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
    "src": "Mint Markets",
    "title": "How IPO-bound PhonePe became a profitable fintech firm in H1FY27: Check expected timeline, issue size, dividend policy",
    "url": "https://www.livemint.com/market/ipo/how-ipo-bound-phonepe-become-a-profitable-fintech-firm-in-h-1fy27-check-expected-timeline-issue-size-dividend-policy-11798103459881.html",
    "ts": "2026-12-24T15:09:40+05:30",
    "sent": 1,
    "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Carlsberg Share Price Live: Carlsberg shares decline ahead of market close, trades at \u20b9502 level",
-   "url": "https://www.thehindubusinessline.com/markets/carlsberg-share-price-carlsberg-ipo-listing-live-updates-dec-24/article71848268.ece",
-   "ts": "2026-12-24T15:09:32+05:30",
-   "sent": -1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through",
-   "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece",
-   "ts": "2026-12-24T15:08:15+05:30",
-   "sent": 0,
-   "sectors": [
-    "Infra"
-   ],
    "stocks": []
   },
   {
@@ -313,97 +735,11 @@
    ]
   },
   {
-   "src": "Mint Markets",
-   "title": "Q3 Results Preview: TCS, Infosys, HCLTech, TechM: What does Motilal Oswal expects in Q3 amid rupee appreciation?",
-   "url": "https://www.livemint.com/market/stock-market-news/q3-results-preview-tcs-infosys-hcltech-techm-what-does-motilal-oswal-expects-in-q3-amid-rupee-appreciation-11798096168412.html",
-   "ts": "2026-12-24T12:55:49+05:30",
-   "sent": 0,
-   "sectors": [
-    "IT"
-   ],
-   "stocks": [
-    "TCS",
-    "INFY"
-   ]
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Muthoot FinCorp bond issue: Get fixed return of 9.10% annually, minimum investment  \u20b91,000; check rating, maturity",
-   "url": "https://www.livemint.com/market/stock-market-news/muthoot-fincorp-bond-issue-get-fixed-return-of-9-10-annually-minimum-investment-rs-1-000-check-rating-maturity-11798095411918.html",
-   "ts": "2026-12-24T12:53:27+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Can Tata Capital\u2019s diversified book cushion it against headwinds?",
-   "url": "https://www.livemint.com/market/mark-to-market/tata-capital-margin-recovery-profit-growth-outlook-11798091714841.html",
-   "ts": "2026-12-24T12:39:29+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
    "src": "Economic Times Markets",
    "title": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
    "url": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
    "ts": "2026-12-24T12:34:03+05:30",
    "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Sudarshan Chemical buyback: Board approves  \u20b9210 crore share repurchase; check price, other key details",
-   "url": "https://www.livemint.com/market/stock-market-news/sudarshan-chemical-buyback-board-approves-rs-210-crore-share-repurchase-check-price-other-key-details-11798094511652.html",
-   "ts": "2026-12-24T12:30:22+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Why is TVS Supply Chain share price falling today? Stock crashes 7% after large trade, expert decodes technical outlook",
-   "url": "https://www.livemint.com/market/stock-market-news/why-is-tvs-supply-chains-share-price-falling-today-stock-crashes-6-after-large-trade-expert-decodes-technical-outlook-11798092881787.html",
-   "ts": "2026-12-24T12:19:12+05:30",
-   "sent": -1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Carlsberg India IPO makes strong debut! Check gains, company financials, other details you should know post-listing",
-   "url": "https://www.livemint.com/market/carlsberg-india-shares-extend-gain-after-listing-at-a-bumper-20-premium-against-ipo-price-buy-sell-or-hold-11798092740919.html",
-   "ts": "2026-12-24T12:12:52+05:30",
-   "sent": 2,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Waaree Energies vs Vikram Solar vs Acme Solar: Top solar stock to buy as PM Surya Ghar portal reopening on Jan 4, 2027",
-   "url": "https://www.livemint.com/market/stock-market-news/waaree-energies-vs-vikram-solar-vs-acme-solar-top-solar-stock-to-buy-as-pm-surya-ghar-portal-reopening-on-jan-4-2027-11798089176438.html",
-   "ts": "2026-12-24T11:55:18+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Shares of GMDC rally over 10% on the news that GNFC signs MoU with it to explore coal-to-chemicals value chain",
-   "url": "https://www.livemint.com/market/stock-market-news/shares-of-gmdc-rally-over-10-on-the-news-that-gnfc-signs-mou-with-it-to-explore-coal-to-chemicals-value-chain-11798091038908.html",
-   "ts": "2026-12-24T11:40:22+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Gold price forecast: Bullion heads for weekly loss - Is the worst over or another crash coming before 2026 ends? Outlook",
-   "url": "https://www.livemint.com/market/commodities/gold-price-forecast-bullion-heads-for-weekly-loss-is-the-worst-over-or-another-crash-coming-before-2026-ends-outlook-11798090869414.html",
-   "ts": "2026-12-24T11:37:13+05:30",
-   "sent": -2,
    "sectors": [],
    "stocks": []
   },
@@ -415,30 +751,6 @@
    "sent": 0,
    "sectors": [],
    "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Small-cap metal stock rallies 18% today defying stock market trend | More steam left? Expert views",
-   "url": "https://www.livemint.com/market/stock-market-news/smallcap-metal-stock-kiocl-rallies-16-today-defying-stock-market-trend-more-steam-left-expert-views-11798089437898.html",
-   "ts": "2026-12-24T11:22:20+05:30",
-   "sent": 1,
-   "sectors": [
-    "Metal"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Adani Group stocks on fire! Why have Adani Enterprises, Adani Ports and Adani Power jumped today? Expert shares top pick",
-   "url": "https://www.livemint.com/market/stock-market-news/adani-group-stocks-on-fire-why-have-adani-enterprises-adani-ports-and-adani-power-jumped-today-expert-shares-top-pick-11798090489265.html",
-   "ts": "2026-12-24T11:15:14+05:30",
-   "sent": 0,
-   "sectors": [
-    "Energy"
-   ],
-   "stocks": [
-    "ADANIENT"
-   ]
   },
   {
    "src": "Economic Times Markets",
@@ -470,17 +782,6 @@
    "stocks": []
   },
   {
-   "src": "Mint Markets",
-   "title": "IPO listings today: Carlsberg India vs Ujin Pharma vs Hotel Polo Towers vs APPL Containers; check debut price, gains",
-   "url": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-carlsberg-india-vs-ujin-pharma-vs-hotel-polo-towers-vs-appl-containers-check-debut-price-gains-11798087735970.html",
-   "ts": "2026-12-24T10:43:30+05:30",
-   "sent": 1,
-   "sectors": [
-    "Pharma"
-   ],
-   "stocks": []
-  },
-  {
    "src": "Economic Times Markets",
    "title": "Why is REalloys stock surging? China rare-earth curbs trigger rally",
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-is-realloys-stock-surging-china-rare-earth-curbs-trigger-rally/slideshow/137005391.cms",
@@ -501,15 +802,6 @@
    "stocks": []
   },
   {
-   "src": "Mint Markets",
-   "title": "Why state-run MMTC stock surged 13% today after 17% fall in 2026 so far | What should investors do? Buy, sell or hold?",
-   "url": "https://www.livemint.com/market/stock-market-news/why-state-run-mmtc-stock-surged-13-today-after-17-fall-in-2026-so-far-what-should-investors-do-buy-sell-or-hold-11798087410611.html",
-   "ts": "2026-12-24T10:36:31+05:30",
-   "sent": -1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
    "src": "Hindu BusinessLine Markets",
    "title": "Sensex falls 248 points, Nifty slips below 25,450 ahead of Christmas",
    "url": "https://www.thehindubusinessline.com/markets/sensex-falls-248-points-nifty-slips-below-25450-ahead-of-christmas/article71851460.ece",
@@ -523,24 +815,6 @@
    "title": "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nissan-shares-surge-15-on-toyota-tie-up-talks-5-things-to-know/slideshow/137003572.cms",
    "ts": "2026-12-24T10:31:03+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "UPI MDR rollout decision deferred: Paytm, Pine Labs, Mobikwik shares crash up to 6%; what experts flagged",
-   "url": "https://www.livemint.com/market/stock-market-news/upi-mdr-rollout-decision-deferred-paytm-pine-labs-mobikwik-shares-crash-up-to-6-what-experts-flagged-11798087066412.html",
-   "ts": "2026-12-24T10:12:52+05:30",
-   "sent": -1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Bosch shares crash 6% after bonus shares, stock split record date; opportunity to buy or wait for more correction?",
-   "url": "https://www.livemint.com/market/stock-market-news/bosch-shares-crash-6-after-bonus-shares-stock-split-record-date-opportunity-to-buy-or-wait-for-more-correction-11798085332663.html",
-   "ts": "2026-12-24T10:12:23+05:30",
    "sent": 1,
    "sectors": [],
    "stocks": []
@@ -878,298 +1152,6 @@
    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
    "ts": "2026-12-23T18:51:49+05:30",
    "sent": -1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Tata AIA launches Global Leaders Fund",
-   "url": "https://www.thehindubusinessline.com/markets/tata-aia-launches-global-leaders-fund/article71848651.ece",
-   "ts": "2026-12-23T18:50:22+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Groww crosses 5-crore demat account mark, captures 20.48% of India\u2019s total",
-   "url": "https://www.thehindubusinessline.com/markets/groww-crosses-5-crore-demat-account-mark-captures-2048-of-indias-total/article71848797.ece",
-   "ts": "2026-12-23T18:12:10+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "Bosch among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms",
-   "ts": "2026-12-23T17:59:14+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
-   "ts": "2026-12-23T17:58:09+05:30",
-   "sent": 0,
-   "sectors": [
-    "Banking"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Ahilyanagar tops Maharashtra\u2019s drought-hit districts; 5 districts account for 31% of affected farmers",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/ahilyanagar-tops-maharashtras-drought-hit-districts-5-districts-account-for-31-of-affected-farmers/article71847797.ece",
-   "ts": "2026-12-23T17:10:47+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "FPIs pour record \u20b91.56-lakh crore into Indian equities in November",
-   "url": "https://www.thehindubusinessline.com/markets/fpis-pour-record-156-lakh-crore-into-indian-equities-in-november/article71848532.ece",
-   "ts": "2026-12-23T17:00:05+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Ananya Birla\u2019s Svatantra Microfin and Sillverton Industries end with 2% listing gains",
-   "url": "https://www.thehindubusinessline.com/markets/svatantra-microfin-lists-at-2-premium-sillverton-industries-sees-tepid-start/article71847761.ece",
-   "ts": "2026-12-23T16:48:45+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Sensex today | Stock Market Highlights: Benchmarks close marginally higher as Sensex rises 0.16% and Nifty 50 gains 0.24%",
-   "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-23rd-december-2026/article71846269.ece",
-   "ts": "2026-12-23T16:18:20+05:30",
-   "sent": 2,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "ONGC strikes two new oil and gas discoveries in Assam and Tripura",
-   "url": "https://www.thehindubusinessline.com/markets/commodities/ongc-strikes-two-new-oil-and-gas-discoveries-in-assam-and-tripura/article71848528.ece",
-   "ts": "2026-12-23T16:17:04+05:30",
-   "sent": 0,
-   "sectors": [
-    "Energy"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Nifty may rally to 29,500 by December 2027: Emkay",
-   "url": "https://www.thehindubusinessline.com/markets/nifty-may-rally-to-29500-by-december-2027-emkay/article71848380.ece",
-   "ts": "2026-12-23T16:16:22+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Rupee ends 1 paisa lower at 92.83 against US dollar",
-   "url": "https://www.thehindubusinessline.com/markets/forex/rupee-ends-1-paisa-lower-at-9283-against-us-dollar/article71848498.ece",
-   "ts": "2026-12-23T16:12:30+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "IPO Listing Updates: Svatantra Microfin, Sillverton Industries stock ends with 2% listing gain",
-   "url": "https://www.thehindubusinessline.com/markets/svatantra-microfin-sillverton-industries-ipo-listing-and-share-live-updates-dec-23/article71844573.ece",
-   "ts": "2026-12-23T16:09:18+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "Rupee dips as year-end flows, oil worries pinch",
-   "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms",
-   "ts": "2026-12-23T16:00:58+05:30",
-   "sent": 0,
-   "sectors": [
-    "Energy"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Shriram Food Industry to launch \u20b9150.5-crore IPO on December 28",
-   "url": "https://www.thehindubusinessline.com/markets/shriram-food-industry-to-launch-1505-crore-ipo-on-december-28/article71848424.ece",
-   "ts": "2026-12-23T15:56:36+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Palm oil may test resistance, dip",
-   "url": "https://www.thehindubusinessline.com/markets/commodities/palm-oil-may-test-resistance-dip/article64677691.ece",
-   "ts": "2026-12-23T15:46:30+05:30",
-   "sent": 0,
-   "sectors": [
-    "Energy"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Rashtriya Chemicals &amp; Fertilizers (Rs 65.8): BUY",
-   "url": "https://www.thehindubusinessline.com/markets/todays-pick/rashtriya-chemicals-ampamp-fertilizers-rs-658-buy/article64604192.ece",
-   "ts": "2026-12-23T15:45:19+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Tata Steel outlook remains negative",
-   "url": "https://www.thehindubusinessline.com/markets/tata-steel-outlook-remains-negative/article64677683.ece",
-   "ts": "2026-12-23T15:44:22+05:30",
-   "sent": -1,
-   "sectors": [
-    "Metal"
-   ],
-   "stocks": [
-    "TATASTEEL"
-   ]
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Gold may rise",
-   "url": "https://www.thehindubusinessline.com/opinion/columns/gnanasekaar-t/gold-may-rise/article64677690.ece",
-   "ts": "2026-12-23T15:37:31+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Currency futures trading up as regulators ease curbs",
-   "url": "https://www.thehindubusinessline.com/markets/currency-futures-trading-up-as-regulators-ease-curbs/article64604489.ece",
-   "ts": "2026-12-23T15:35:06+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Gold to test support, rise",
-   "url": "https://www.thehindubusinessline.com/opinion/columns/gnanasekaar-t/gold-to-test-support-rise/article64678328.ece",
-   "ts": "2026-12-23T15:34:25+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Gold to test support",
-   "url": "https://www.thehindubusinessline.com/opinion/columns/gnanasekaar-t/gold-to-test-support/article64678354.ece",
-   "ts": "2026-12-23T15:33:51+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "India extends countervailing duty on Malaysian aluminium wire imports till June 2027",
-   "url": "https://www.thehindubusinessline.com/markets/commodities/india-extends-countervailing-duty-on-malaysian-aluminium-wire-imports-till-june-2027/article71848299.ece",
-   "ts": "2026-12-23T15:18:29+05:30",
-   "sent": 0,
-   "sectors": [
-    "Metal"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "India court sets aside order for Franklin Templeton to refund \u20b9500 crore to investors",
-   "url": "https://www.thehindubusinessline.com/money-and-banking/india-court-sets-aside-order-for-franklin-templeton-to-refund-500-crore-to-investors/article71848206.ece",
-   "ts": "2026-12-23T14:24:32+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "IT stocks weigh on Sensex, Nifty; Rupee nears 93",
-   "url": "https://www.thehindubusinessline.com/markets/it-stocks-weigh-on-sensex-nifty-rupee-nears-93/article71848233.ece",
-   "ts": "2026-12-23T14:22:06+05:30",
-   "sent": 0,
-   "sectors": [
-    "IT"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "SEBI eyes mid-2027 for completing corporate bond tokenisation pilot",
-   "url": "https://www.thehindubusinessline.com/markets/sebi-eyes-mid-2027-for-completing-corporate-bond-tokenisation-pilot/article71848151.ece",
-   "ts": "2026-12-23T14:20:34+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Sensex, Nifty slip as Tech Mahindra, Indigo, Suzuki drags",
-   "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-slip-as-tech-mahindra-drags/article71847658.ece",
-   "ts": "2026-12-23T14:14:02+05:30",
-   "sent": 0,
-   "sectors": [
-    "IT",
-    "Auto"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Today\u2019s Gold Rate in India: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
-   "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-23-2026/article71848179.ece",
-   "ts": "2026-12-23T13:45:45+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Today\u2019s Gold Rate in India: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
-   "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-23-2026/article71848178.ece",
-   "ts": "2026-12-23T13:43:50+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-withdraw-over-rs-10000-crore-each-from-6-sectors-in-cy26-power-oil-and-auto-among-them/slideshow/136975039.cms",
-   "ts": "2026-12-23T13:31:50+05:30",
-   "sent": 0,
-   "sectors": [
-    "Auto",
-    "Energy"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/gold-silver-etfs-draw-big-money-despite-correction-whats-in-store-for-2027/videoshow/136973462.cms",
-   "ts": "2026-12-23T12:38:02+05:30",
-   "sent": 0,
    "sectors": [],
    "stocks": []
   }
