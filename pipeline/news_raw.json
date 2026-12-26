@@ -1,6 +1,262 @@
 {
  "items": [
   {
+   "src": "Economic Times Markets",
+   "title": "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/slideshow/137059253.cms",
+   "ts": "2026-12-26T15:30:42+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
+   "url": "https://www.livemint.com/market/stock-market-news/dstreets-dividend-darlings-10-stocks-that-havent-missed-a-payout-in-10-years-tcs-itc-ongc-ntpc-to-coal-india-11798277222908.html",
+   "ts": "2026-12-26T15:17:48+05:30",
+   "sent": 1,
+   "sectors": [
+    "IT",
+    "FMCG",
+    "Energy"
+   ],
+   "stocks": [
+    "TCS",
+    "ITC"
+   ]
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
+   "ts": "2026-12-26T15:07:44+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "Grasim Industries to raise up to \u20b91,380 crore via NCDs from ADB",
+   "url": "https://www.thehindubusinessline.com/markets/stock-markets/grasim-industries-to-raise-up-to-1380-crore-via-ncds-from-adb/article71858684.ece",
+   "ts": "2026-12-26T15:05:29+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "High dividend paying stock: Maharashtra Scooters name changed; check new scrip symbol on NSE",
+   "url": "https://www.livemint.com/market/stock-market-news/high-dividend-paying-stock-maharashtra-scooters-name-changed-check-new-scrip-symbol-on-nse-11798276389682.html",
+   "ts": "2026-12-26T14:52:50+05:30",
+   "sent": 2,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
+   "ts": "2026-12-26T14:26:56+05:30",
+   "sent": 1,
+   "sectors": [
+    "IT"
+   ],
+   "stocks": [
+    "TCS",
+    "INFY"
+   ]
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-defence-darlings-these-8-stocks-rally-up-to-400-returns-in-2026/slideshow/137057726.cms",
+   "ts": "2026-12-26T14:13:23+05:30",
+   "sent": 1,
+   "sectors": [
+    "Infra"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity",
+   "url": "https://www.livemint.com/market/stock-market-news/cyberattacks-surge-can-wipro-hcltech-turn-rising-cyber-threats-into-revenue-growth-experts-decode-opportunity-11798270890755.html",
+   "ts": "2026-12-26T14:02:27+05:30",
+   "sent": 2,
+   "sectors": [
+    "IT"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms",
+   "ts": "2026-12-26T12:30:41+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels next week",
+   "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html",
+   "ts": "2026-12-26T12:27:07+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what happened",
+   "url": "https://www.livemint.com/market/stock-market-news/717-rally-in-5-yrs-karur-vysya-bank-stock-in-focus-due-mobile-banking-app-services-news-heres-what-happened-11798262889483.html",
+   "ts": "2026-12-26T11:35:10+05:30",
+   "sent": 1,
+   "sectors": [
+    "Banking"
+   ],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive",
+   "url": "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html",
+   "ts": "2026-12-26T11:21:55+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Can Greg Abel recreate Buffett's market-bottom signal? What Berkshire's $357 billion cash pile tells investors",
+   "url": "https://www.livemint.com/market/stock-market-news/can-greg-abel-recreate-buffetts-market-bottom-signal-what-berkshires-357-billion-cash-pile-tells-investors-11798258116779.html",
+   "ts": "2026-12-26T10:49:46+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Upcoming IPOs next week, Dec 28-Jan 1 : 5 new issues to open, 9 listing- Check price band, issue size, and other details",
+   "url": "https://www.livemint.com/market/ipo/upcoming-ipos-next-week-dec-28-jan-1-5-new-issues-to-open-9-listing-check-price-band-issue-size-and-other-details-11798259195052.html",
+   "ts": "2026-12-26T10:32:58+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+   "ts": "2026-12-26T10:22:06+05:30",
+   "sent": 0,
+   "sectors": [
+    "IT",
+    "Banking"
+   ],
+   "stocks": [
+    "HDFCBANK",
+    "INFY"
+   ]
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Stocks to buy under  \u20b9200: Mehul Kothari of Anand Rathi recommends three shares \u2014 PNB, Samvardhana Motherson, Sintercom",
+   "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-three-shares-pnb-samvardhana-motherson-sintercom-11798257123014.html",
+   "ts": "2026-12-26T09:57:13+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+   "ts": "2026-12-26T09:50:11+05:30",
+   "sent": 0,
+   "sectors": [
+    "Energy"
+   ],
+   "stocks": [
+    "RELIANCE",
+    "ADANIENT"
+   ]
+  },
+  {
+   "src": "Mint Markets",
+   "title": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000",
+   "url": "https://www.livemint.com/market/commodities/gold-outlook-2027-wall-street-sees-20-rebound-why-goldman-sachs-ubs-bofa-expect-prices-to-hit-5000-11798254824669.html",
+   "ts": "2026-12-26T09:18:09+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "US Markets: Could slowing down AI make Anthropic billions? Why its 2027 safety bet could be a major business opportunity",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-could-slowing-down-ai-make-anthropic-billions-why-its-2027-safety-bet-could-be-a-major-business-opportunity-11798251440932.html",
+   "ts": "2026-12-26T08:41:16+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "EM stocks, currencies gain as US-China trade truce extended",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
+   "ts": "2026-12-26T08:38:11+05:30",
+   "sent": 1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Economic Times Markets",
+   "title": "A year of market shocks leaves Wall Street split on 2027 trades",
+   "url": "Lu Wang",
+   "ts": "2026-12-26T08:29:32+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-michael-burry-dumps-nvidia-for-broadcom-in-2027-why-jpmorgan-bernstein-and-jefferies-see-upside-11798248141171.html",
+   "ts": "2026-12-26T07:29:53+05:30",
+   "sent": 0,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html",
+   "ts": "2026-12-26T06:30:19+05:30",
+   "sent": 2,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Mint Markets",
+   "title": "The near 94,000-crore cushion to India's FPI sell-off",
+   "url": "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html",
+   "ts": "2026-12-26T06:00:19+05:30",
+   "sent": -1,
+   "sectors": [],
+   "stocks": []
+  },
+  {
+   "src": "Hindu BusinessLine Markets",
+   "title": "India\u2019s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
+   "url": "https://www.thehindubusinessline.com/markets/commodities/indias-oil-demand-likely-to-grow-by-410000-barrelsday-in-2027-opec/article71856712.ece",
+   "ts": "2026-12-25T22:00:13+05:30",
+   "sent": 0,
+   "sectors": [
+    "Energy"
+   ],
+   "stocks": []
+  },
+  {
    "src": "Mint Markets",
    "title": "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
    "url": "https://www.livemint.com/market/stock-market-news/rr-kabel-shares-fall-38-in-3-months-is-cable-stock-a-value-buy-now-choice-sees-50-returns-check-target-price-11798214784818.html",
@@ -22,7 +278,7 @@
   },
   {
    "src": "Mint Markets",
-   "title": "AI skeptic Michael Burry has found a chip stock to love, and it's his wager on what comes after Nvidia's reign",
+   "title": "Michael Burry has found an AI winner, and it's his wager on what comes after Nvidia's reign",
    "url": "https://www.livemint.com/market/big-short-investor-michael-burry-is-buying-broadcom-betting-it-will-thrive-as-nvidias-ai-dominance-fades-11798211420574.html",
    "ts": "2026-12-25T21:03:47+05:30",
    "sent": 0,
@@ -36,17 +292,6 @@
    "ts": "2026-12-25T20:44:33+05:30",
    "sent": 0,
    "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "India\u2019s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
-   "url": "https://www.thehindubusinessline.com/markets/commodities/indias-oil-demand-likely-to-grow-by-410000-barrelsday-in-2027-opec/article71856712.ece",
-   "ts": "2026-12-25T20:38:23+05:30",
-   "sent": 0,
-   "sectors": [
-    "Energy"
-   ],
    "stocks": []
   },
   {
@@ -352,20 +597,11 @@
    "stocks": []
   },
   {
-   "src": "Mint Markets",
-   "title": "RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details",
-   "url": "https://www.livemint.com/market/stock-market-news/rvnl-vs-irfc-vs-railtel-vs-irctc-which-railway-psu-delivered-better-dividend-in-2026-cash-payout-yield-other-details-11798171067686.html",
-   "ts": "2026-12-25T10:32:26+05:30",
+   "src": "Economic Times Markets",
+   "title": "India's retail sector is chasing 10% growth in 2027, but shoppers may have other plans",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/indias-retail-sector-is-chasing-10-growth-in-2027-but-shoppers-may-have-other-plans/articleshow/137052560.cms",
+   "ts": "2026-12-25T10:33:53+05:30",
    "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Gold rate down nearly 30% from record high: Experts unveil investment strategy for 2027",
-   "url": "https://www.livemint.com/market/stock-market-news/mcx-gold-rate-today-in-india-down-nearly-30-from-record-high-experts-unveil-this-strategy-for-investors-in-2027-11798172483868.html",
-   "ts": "2026-12-25T10:14:11+05:30",
-   "sent": 2,
    "sectors": [],
    "stocks": []
   },
@@ -406,27 +642,6 @@
    "stocks": []
   },
   {
-   "src": "Mint Markets",
-   "title": "Xerox stock rises over 110%: How surge in cyberattacks is helping 120-year-old printing company",
-   "url": "https://www.livemint.com/market/xerox-stock-rises-over-110-how-surge-in-cyberattacks-is-helping-120-year-old-printing-company-11798170185497.html",
-   "ts": "2026-12-25T09:25:36+05:30",
-   "sent": 2,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Dividend, buyback, stock split next week: Vedanta Aluminium, Indian Oil, RVNL among 8 stocks to watch | Record dates",
-   "url": "https://www.livemint.com/market/stock-market-news/dividend-buyback-stock-split-next-week-vedanta-aluminium-indian-oil-rvnl-among-8-stocks-to-watch-record-dates-11798170094167.html",
-   "ts": "2026-12-25T09:22:50+05:30",
-   "sent": 2,
-   "sectors": [
-    "Metal",
-    "Energy"
-   ],
-   "stocks": []
-  },
-  {
    "src": "Hindu BusinessLine Markets",
    "title": "Natural diamonds witnessing an uptrend after slowdown in recent years, says IGI",
    "url": "https://www.thehindubusinessline.com/markets/commodities/natural-diamonds-witnessing-an-uptrend-after-slowdown-in-recent-years-says-igi/article71853147.ece",
@@ -434,19 +649,6 @@
    "sent": 0,
    "sectors": [],
    "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027;  check target prices",
-   "url": "https://www.livemint.com/market/stock-market-news/gail-pnb-hal-best-psu-stocks-to-buy-before-budget-in-2027-check-target-prices-11798167763681.html",
-   "ts": "2026-12-25T08:43:27+05:30",
-   "sent": 1,
-   "sectors": [
-    "Energy"
-   ],
-   "stocks": [
-    "HAL"
-   ]
   },
   {
    "src": "Economic Times Markets",
@@ -469,93 +671,10 @@
    "stocks": []
   },
   {
-   "src": "Mint Markets",
-   "title": "US markets today: USA Rare Earth to MP Materials\u2014why rare earth stocks are rising amid Santa rally? Explained",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-usa-rare-earth-to-mp-materials-why-rare-earth-stocks-are-rising-amid-santa-rally-explained-11798164545491.html",
-   "ts": "2026-12-25T08:21:53+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Rising cyber threats put these four stocks on the radar",
-   "url": "https://www.livemint.com/market/stock-market-news/cybersecurity-stocks-india-best-cybersecurity-stocks-11798115316395.html",
-   "ts": "2026-12-25T08:00:20+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Eighth pay panel is the next consumption trigger: Icra\u2019s Aditi Nayar",
-   "url": "https://www.livemint.com/market/mark-to-market/eighth-pay-panel-is-the-next-consumption-trigger-icra-s-aditi-nayar-11798092727803.html",
-   "ts": "2026-12-25T08:00:17+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
    "src": "Hindu BusinessLine Markets",
    "title": "Trump announces 100% tariff on anthracite coal imports",
    "url": "https://www.thehindubusinessline.com/markets/commodities/trump-announces-100-tariff-on-anthracite-coal-imports/article71855434.ece",
    "ts": "2026-12-25T07:32:14+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "US markets today: Up 92% in a month! Anthropic stock hits 52-week high; why is AI stock skyrocketing? 3 reasons",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-up-92-in-a-month-anthropic-stock-hits-52-week-high-why-is-ai-stock-skyrocketing-3-reasons-11798161576608.html",
-   "ts": "2026-12-25T07:24:55+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Bonds suddenly look like good protection against an AI selloff",
-   "url": "https://www.livemint.com/market/bonds-suddenly-look-like-good-protection-against-an-ai-selloff-11798160445943.html",
-   "ts": "2026-12-25T06:39:11+05:30",
-   "sent": -1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Stock market holiday: BSE, NSE closed today for Christmas? Here's full official trade holiday calendar",
-   "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-today-for-christmas-heres-full-official-trade-holiday-calendar-11798159531621.html",
-   "ts": "2026-12-25T06:35:02+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
-   "url": "https://www.livemint.com/market/japan-stock-foreign-inflows-set-for-13-year-high-in-2026-11798156478754.html",
-   "ts": "2026-12-25T05:24:38+05:30",
-   "sent": 1,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Oil Steadies With Little Sign of Harm to Hormuz Flows",
-   "url": "https://www.livemint.com/market/oil-steadies-with-little-sign-of-harm-to-hormuz-flows-11798142325891.html",
-   "ts": "2026-12-25T01:28:45+05:30",
-   "sent": 0,
-   "sectors": [
-    "Energy"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Mint Markets",
-   "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
-   "url": "https://www.livemint.com/market/wall-street-higher-dollar-dips-as-trump-to-sign-chip-crackdown-11798141290077.html",
-   "ts": "2026-12-25T01:11:29+05:30",
    "sent": 0,
    "sectors": [],
    "stocks": []
@@ -1054,116 +1173,6 @@
    "sectors": [
     "Energy"
    ],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "Emkay\u2019s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms",
-   "ts": "2026-12-24T09:59:06+05:30",
-   "sent": 0,
-   "sectors": [
-    "Banking"
-   ],
-   "stocks": [
-    "HDFCBANK",
-    "ADANIENT"
-   ]
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "Bosch among 3 stocks closed crossing above VWAP. Do you own any?",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-3-stocks-closed-crossing-above-vwap-do-you-own-any/slideshow/137002421.cms",
-   "ts": "2026-12-24T09:36:20+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Top mergers, demergers and biggest business deals of 2026",
-   "url": "https://www.thehindubusinessline.com/companies/top-mergers-demergers-and-biggest-business-deals-of-2026/article71848062.ece",
-   "ts": "2026-12-24T09:32:30+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "Eternal among 3 stocks flashing White Marubozu pattern",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-among-3-stocks-flashing-white-marubozu-pattern/slideshow/137002442.cms",
-   "ts": "2026-12-24T09:24:55+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": [
-    "ETERNAL"
-   ]
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Carlsberg India debut to set tone for liquor makers\u2019 IPO wave",
-   "url": "https://www.thehindubusinessline.com/companies/carlsberg-india-debut-to-set-tone-for-liquor-makers-ipo-wave/article71851396.ece",
-   "ts": "2026-12-24T09:14:27+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "JBM Auto among 4 stocks flashing RSI Trending Up signal",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/jbm-auto-among-4-stocks-flashing-rsi-trending-up-signal/slideshow/137001931.cms",
-   "ts": "2026-12-24T09:12:41+05:30",
-   "sent": 0,
-   "sectors": [
-    "Auto"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Hindu BusinessLine Markets",
-   "title": "Rare-Earth stocks retreat after US-China trade truce extension",
-   "url": "https://www.thehindubusinessline.com/markets/commodities/rare-earth-stocks-retreat-after-us-china-trade-truce-extension/article71851393.ece",
-   "ts": "2026-12-24T09:05:47+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137001494.cms",
-   "ts": "2026-12-24T08:36:03+05:30",
-   "sent": 2,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "Nilesh Shah flags need for a wider investment playbook for 2027",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/change-your-game-as-pitch-is-changing/articleshow/137001110.cms",
-   "ts": "2026-12-24T08:16:19+05:30",
-   "sent": 0,
-   "sectors": [],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms",
-   "ts": "2026-12-24T07:41:31+05:30",
-   "sent": -2,
-   "sectors": [
-    "Energy"
-   ],
-   "stocks": []
-  },
-  {
-   "src": "Economic Times Markets",
-   "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-inflation-data-fuels-fed-rate-hike-bets/articleshow/137000720.cms",
-   "ts": "2026-12-24T07:39:37+05:30",
-   "sent": -1,
-   "sectors": [],
    "stocks": []
   }
  ]
